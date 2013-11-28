@@ -23,7 +23,8 @@ http://droonga.org/2013/11/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
 
-Now Droonga is now under active development. The version number of this release is 0.7.0. This means "usable" not "stable".
+Now Droonga is now under active development.
+The version number of this release is 0.7.0. This means "usable" not "stable".
 Please try Droonga and join us to accelerate the development!
 ```
 
