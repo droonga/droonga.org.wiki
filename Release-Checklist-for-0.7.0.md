@@ -37,6 +37,8 @@ Please try Droonga and join us to accelerate the development!
 
 groonga-dev@lists.sourceforge.jp
 
+http://sourceforge.jp/projects/groonga/lists/archive/dev/
+
 ```text
 Subject: [ANN] Droonga 0.7.0 をリリースしました
 
