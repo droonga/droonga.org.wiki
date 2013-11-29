@@ -38,7 +38,23 @@ Please try Droonga and join us to accelerate the development!
 groonga-dev@lists.sourceforge.jp
 
 ```text
-TODO
+Subject: [ANN] Droonga 0.7.0 をリリースしました
+
+本日、いい肉の日に Droonga 0.7.0 をリリースしました！
+これは Droonga の初めてのリリースです。
+http://droonga.org/2013/11/29/release.html
+
+Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。 検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、Droongaは高い柔軟性と拡張性を備えています。 また、Droongaは既存操作の組み合わせによる複雑な操作にも対応しています。 ユーザーはRubyでプラグインを開発して、独自の操作をDroongaに加える事ができます。
+
+リリースしたバージョンは 0.7.0 です。これは「使用可能」であるものの「安定しているという」という意図です。
+Droonga は現在活発に開発が行われております。
+興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
+
+ところで、本日2013年11月29日(金)は「全文検索エンジンGroongaを囲む夕べ 4」の日です。
+http://atnd.org/events/43461
+「Groonga関連情報全部出し」をテーマに、GroongaやDroongaの情報が
+どどーんと得られる機会となっております。
+お席に若干の余裕がございますので、お誘い合わせのうえぜひご参加ください！
 ```
 
 ### [ ] blogroonga
