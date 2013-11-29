@@ -68,7 +68,7 @@ http://atnd.org/events/43461
 お席に若干の余裕がございますので、お誘い合わせのうえぜひご参加ください！
 ```
 
-### [ ] blogroonga
+### [X] blogroonga
 
 http://groonga.org/blog/
 
