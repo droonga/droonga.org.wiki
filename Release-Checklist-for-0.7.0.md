@@ -110,3 +110,9 @@ Droongaは、ストリーム指向の処理モデルを採用したスケーラ�
 リリースのエントリはこちらです:
 http://droonga.org/2013/11/29/release.html
 ```
+
+### [X] Twitter
+
+```text
+Droonga 0.7.0 is out! This is the first release of Droonga. Droonga is a scalable data processing engine. http://droonga.org/2013/11/29/release.html
+```
