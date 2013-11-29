@@ -96,5 +96,11 @@ Please try Droonga and join us to accelerate the development!
 Share droonga.org entry with attractive message:
 
 ```
-TODO
+本日、いい肉の日に Droonga 0.7.0 をリリースしました！
+Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
+活発に開発が進められていますので、ぜひ、触ってみてください！
+本日の Groonga 勉強会で感想をいただけたりすると嬉しいです！
+
+リリースのエントリはこちらです:
+http://droonga.org/2013/11/29/release.html
 ```
