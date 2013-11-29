@@ -7,11 +7,11 @@
 
 ## Announce
 
-### [ ] droonga.org
+### [X] droonga.org
 
 http://droonga.org/2013/11/29/release.html
 
-### [ ] groonga-talk
+### [X] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -35,7 +35,7 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] groonga-dev
+### [X] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -95,7 +95,7 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] facebook
+### [X] facebook
 
 https://www.facebook.com/groonga
 
