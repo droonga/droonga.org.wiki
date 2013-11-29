@@ -2,7 +2,7 @@
 
 See [[Release Checklist for 0.7.0]] as an example.
 
-## Create tags and publish package.
+## Create tags and publish package
 
 #### fluent-plugin-droonga
 
@@ -39,4 +39,10 @@ $ npm install express-droonga
 
 After all you should bump the version embedded in the "package.json" for the next release.
 
+## Announce the release
 
+ * droonga.org(this project)'s news, like: http://droonga.org/2013/11/29/release.html
+ * groonga-talk mailing list: groonga-talk@lists.sourceforge.net
+ * groonga-dev mailing list: groonga-dev@lists.sourceforge.jp
+ * blogroonga: https://github.com/groonga/groonga.org/tree/gh-pages/en/_posts and https://github.com/groonga/groonga.org/tree/gh-pages/ja/_posts
+ * Twitter https://twitter.com/groonga
