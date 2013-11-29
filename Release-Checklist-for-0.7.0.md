@@ -2,8 +2,8 @@
 
 * [X] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
 * [X] express-droonga https://npmjs.org/package/express-droonga
-* [ ] droonga-client
-* [ ] drntest
+* [X] droonga-client http://rubygems.org/gems/droonga-client
+* [X] drntest http://rubygems.org/gems/drntest
 
 ## Announce
 
