@@ -15,6 +15,8 @@ http://droonga.org/2013/11/29/release.html
 
 groonga-talk@lists.sourceforge.net
 
+http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
+
 ```text
 Subject: [ANN] Droonga 0.7.0 has been released
 
