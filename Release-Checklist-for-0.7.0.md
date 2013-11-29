@@ -93,6 +93,8 @@ Please try Droonga and join us to accelerate the development!
 
 ### [ ] facebook
 
+https://www.facebook.com/groonga
+
 Share droonga.org entry with attractive message:
 
 ```
