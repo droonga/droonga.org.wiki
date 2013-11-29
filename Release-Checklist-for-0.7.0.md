@@ -19,7 +19,7 @@ groonga-talk@lists.sourceforge.net
 Subject: [ANN] Droonga 0.7.0 has been released
 
 Today we've released Droonga 0.7.0. This is the first release of Droonga.
-"http://droonga.org/2013/11/29/release.html":http://droonga.org/2013/11/29/release.html
+The release announce entry: http://droonga.org/2013/11/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
 It is based on a stream-oriented processing model, so it operates
@@ -42,7 +42,7 @@ Subject: [ANN] Droonga 0.7.0 をリリースしました
 
 本日、いい肉の日に Droonga 0.7.0 をリリースしました！
 これは Droonga の初めてのリリースです。
-http://droonga.org/2013/11/29/release.html
+リリースアナウンスのエントリー： http://droonga.org/2013/11/29/release.html
 
 Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
 検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、
