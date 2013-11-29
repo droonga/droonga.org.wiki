@@ -48,4 +48,4 @@ After all you should bump the version embedded in the "package.json" for the nex
    * https://github.com/groonga/groonga.org/tree/gh-pages/en/_posts
    * https://github.com/groonga/groonga.org/tree/gh-pages/ja/_posts
  * Twitter https://twitter.com/groonga
- * Facebook https://www.facebook.com/
+ * Facebook https://www.facebook.com/groonga
