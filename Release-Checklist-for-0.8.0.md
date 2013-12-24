@@ -1,17 +1,17 @@
 ## Publish packages
 
-* [X] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
-* [X] express-droonga https://npmjs.org/package/express-droonga
-* [X] droonga-client http://rubygems.org/gems/droonga-client
-* [X] drntest http://rubygems.org/gems/drntest
+* [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
+* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [ ] droonga-client http://rubygems.org/gems/droonga-client
+* [ ] drntest http://rubygems.org/gems/drntest
 
 ## Announce
 
-### [X] droonga.org
+### [ ] droonga.org
 
 http://droonga.org/2013/11/29/release.html
 
-### [X] groonga-talk
+### [ ] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -35,7 +35,7 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [X] groonga-dev
+### [ ] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -68,7 +68,7 @@ http://atnd.org/events/43461
 お席に若干の余裕がございますので、お誘い合わせのうえぜひご参加ください！
 ```
 
-### [X] blogroonga
+### [ ] blogroonga
 
 http://groonga.org/blog/
 
@@ -95,7 +95,7 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [X] facebook
+### [ ] facebook
 
 https://www.facebook.com/groonga
 
@@ -111,7 +111,7 @@ Droongaは、ストリーム指向の処理モデルを採用したスケーラ�
 http://droonga.org/2013/11/29/release.html
 ```
 
-### [X] Twitter
+### [ ] Twitter
 
 https://twitter.com/groonga
 
