@@ -1,3 +1,5 @@
+!!WORK IN PROGRESS!!
+
 ## Publish packages
 
 * [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
