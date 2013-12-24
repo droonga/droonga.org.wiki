@@ -11,7 +11,7 @@
 
 ### [ ] droonga.org
 
-http://droonga.org/2013/11/29/release.html
+http://droonga.org/2013/12/29/release.html
 
 ### [ ] groonga-talk
 
@@ -23,7 +23,7 @@ http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 Subject: [ANN] Droonga 0.8.0 has been released
 
 Today we've released Droonga 0.8.0.
-The release announce entry: http://droonga.org/2013/11/29/release.html
+The release announce entry: http://droonga.org/2013/12/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
 It is based on a stream-oriented processing model, so it operates
@@ -47,7 +47,7 @@ http://sourceforge.jp/projects/groonga/lists/archive/dev/
 Subject: [ANN] Droonga 0.8.0 をリリースしました
 
 本日、 Droonga 0.8.0 をリリースしました！
-リリースアナウンスのエントリー： http://droonga.org/2013/11/29/release.html
+リリースアナウンスのエントリー： http://droonga.org/2013/12/29/release.html
 
 Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
 検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、
@@ -73,7 +73,7 @@ title: Droonga 0.8.0 has been released
 h2. Droonga 0.8.0 has been released
 
 Today we've released Droonga 0.8.0. This is the first release of Droonga.
-http://droonga.org/2013/11/29/release.html
+http://droonga.org/2013/12/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
 It is based on a stream-oriented processing model, so it operates
@@ -99,7 +99,7 @@ Droongaは、ストリーム指向の処理モデルを採用したスケーラ�
 活発に開発が進められていますので、ぜひ、触ってみてください！
 
 リリースのエントリはこちらです:
-http://droonga.org/2013/11/29/release.html
+http://droonga.org/2013/12/29/release.html
 ```
 
 ### [ ] Twitter
@@ -107,5 +107,5 @@ http://droonga.org/2013/11/29/release.html
 https://twitter.com/groonga
 
 ```text
-Droonga 0.8.0 is out! This is the first stable release of Droonga. Droonga is a scalable data processing engine. http://droonga.org/2013/11/29/release.html
+Droonga 0.8.0 is out! This is the first stable release of Droonga. Droonga is a scalable data processing engine. http://droonga.org/2013/12/29/release.html
 ```
