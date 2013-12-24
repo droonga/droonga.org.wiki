@@ -20,7 +20,7 @@ http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 ```text
 Subject: [ANN] Droonga 0.8.0 has been released
 
-Today we've released Droonga 0.8.0. This is the first release of Droonga.
+Today we've released Droonga 0.8.0.
 The release announce entry: http://droonga.org/2013/11/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
@@ -44,8 +44,7 @@ http://sourceforge.jp/projects/groonga/lists/archive/dev/
 ```text
 Subject: [ANN] Droonga 0.8.0 をリリースしました
 
-本日、いい肉の日に Droonga 0.8.0 をリリースしました！
-これは Droonga の初めてのリリースです。
+本日、 Droonga 0.8.0 をリリースしました！
 リリースアナウンスのエントリー： http://droonga.org/2013/11/29/release.html
 
 Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
@@ -58,14 +57,6 @@ Droongaは高い柔軟性と拡張性を備えています。
 これは「使用可能」であるものの「安定版ではない」という意味が込められています。
 Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
-
-【本日2013年11月29日開催】「全文検索エンジンGroongaを囲む夕べ 4」へのお誘い
-
-ところで、本日2013年11月29日(金)は「全文検索エンジンGroongaを囲む夕べ 4」の日です。
-http://atnd.org/events/43461
-「Groonga関連情報全部出し」をテーマに、GroongaやDroongaの情報が
-どどーんと得られる機会となっております。
-お席に若干の余裕がございますので、お誘い合わせのうえぜひご参加ください！
 ```
 
 ### [ ] blogroonga
@@ -102,10 +93,9 @@ https://www.facebook.com/groonga
 Share droonga.org entry with attractive message:
 
 ```
-本日、いい肉の日に Droonga 0.8.0 をリリースしました！
+本日、 Droonga 0.8.0 をリリースしました！
 Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
 活発に開発が進められていますので、ぜひ、触ってみてください！
-本日の Groonga 勉強会で感想をいただけたりすると嬉しいです！
 
 リリースのエントリはこちらです:
 http://droonga.org/2013/11/29/release.html
