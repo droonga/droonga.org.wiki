@@ -23,6 +23,8 @@ After all you should bump the version embedded in the "fluent-plugin-droonga.gem
 
 #### express-droonga
 
+At first, if you've never released any package to the npmjs.org, then you have to register yourself. Run a command "npm adduser" and register yourself, with a lately version of the npm. (It will fail if you are trying to do it with an old version like 0.6.x which is installed by "apt".)
+
 ```
 $ git tag -a v0.8.0
 $ git push --tags
