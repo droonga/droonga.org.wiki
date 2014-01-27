@@ -30,7 +30,6 @@ The processing model makes Droonga flexible and extensible.
 Droonga can also process complex operations by mixing operations.
 Users can add custom operations to Droonga as Ruby plugins easily.
 
-The version number of this release is 0.9.0. This is the first stable release.
 Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
@@ -53,7 +52,6 @@ Droongaは高い柔軟性と拡張性を備えています。
 また、Droongaは既存操作の組み合わせによる複雑な操作にも対応しています。
 ユーザーはRubyでプラグインを開発して、独自の操作をDroongaに加える事ができます。
 
-リリースしたバージョンは 0.9.0 です。これは、はじめての安定版リリースです。
 Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
@@ -70,7 +68,7 @@ title: Droonga 0.9.0 has been released
 
 h2. Droonga 0.9.0 has been released
 
-Today we've released Droonga 0.9.0. This is the first release of Droonga.
+Today we've released Droonga 0.9.0.
 http://droonga.org/2014/01/29/release.html
 
 Droonga is a scalable data processing engine, built on top of Groonga.
@@ -80,7 +78,6 @@ The processing model makes Droonga flexible and extensible.
 Droonga can also process complex operations by mixing operations.
 Users can add custom operations to Droonga as Ruby plugins easily.
 
-The version number of this release is 0.9.0. This is the first stable release.
 Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
@@ -105,5 +102,5 @@ http://droonga.org/2014/01/29/release.html
 https://twitter.com/groonga
 
 ```text
-Droonga 0.9.0 is out! This is the first stable release of Droonga. Droonga is a scalable data processing engine. http://droonga.org/2014/01/29/release.html
+Droonga 0.9.0 is out! Droonga is a scalable data processing engine. http://droonga.org/2014/01/29/release.html
 ```
