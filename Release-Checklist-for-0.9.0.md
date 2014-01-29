@@ -1,9 +1,9 @@
 ## Publish packages
 
-* [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
-* [ ] express-droonga https://npmjs.org/package/express-droonga
-* [ ] droonga-client http://rubygems.org/gems/droonga-client
-* [ ] drntest http://rubygems.org/gems/drntest
+* [X] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
+* [X] express-droonga https://npmjs.org/package/express-droonga
+* [X] droonga-client http://rubygems.org/gems/droonga-client
+* [X] drntest http://rubygems.org/gems/drntest
 
 ## Announce
 
