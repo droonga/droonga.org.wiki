@@ -82,7 +82,7 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] facebook
+### [X] facebook
 
 https://www.facebook.com/groonga
 
