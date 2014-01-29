@@ -4,6 +4,7 @@
 * [X] express-droonga https://npmjs.org/package/express-droonga
 * [X] droonga-client http://rubygems.org/gems/droonga-client
 * [X] drntest http://rubygems.org/gems/drntest
+* [X] drnbench http://rubygems.org/gems/drnbench
 
 ## Announce
 
