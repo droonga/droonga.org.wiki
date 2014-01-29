@@ -7,7 +7,7 @@
 
 ## Announce
 
-### [ ] droonga.org
+### [X] droonga.org
 
 http://droonga.org/news/2014/01/29/release.html
 
