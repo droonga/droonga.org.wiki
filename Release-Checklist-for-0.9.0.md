@@ -98,7 +98,7 @@ Droongaは、ストリーム指向の処理モデルを採用したスケーラ�
 http://droonga.org/news/2014/01/29/release.html
 ```
 
-### [ ] Twitter
+### [X] Twitter
 
 https://twitter.com/groonga
 
