@@ -86,7 +86,7 @@ Droongaシステムをデプロイしてベンチマークをとったりしな�
 も確認しているので、今後のDroongaにもご期待下さい！
 ```
 
-### [X] blogroonga
+### [X] blogroonga (en)
 
 http://groonga.org/blog/
 
