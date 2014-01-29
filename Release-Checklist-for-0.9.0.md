@@ -35,26 +35,55 @@ Now Droonga is under active development.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] groonga-dev
+### [X] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
 http://sourceforge.jp/projects/groonga/lists/archive/dev/
 
 ```text
-Subject: [ANN] Droonga 0.9.0 をリリースしました
+Subject: [ANN] Droonga 0.9.0
 
-本日、 Droonga 0.9.0 をリリースしました！
-リリースアナウンスのエントリー： http://droonga.org/news/2014/01/29/release.html
+須藤です。
 
-Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
-検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、
-Droongaは高い柔軟性と拡張性を備えています。
-また、Droongaは既存操作の組み合わせによる複雑な操作にも対応しています。
-ユーザーはRubyでプラグインを開発して、独自の操作をDroongaに加える事ができます。
+今日は今年最初の肉の日ですね！
+Droonga 0.9.0をリリースしました！
 
-Droonga は現在活発に開発が行われております。
-興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
+リリースアナウンスのエントリー: http://droonga.org/news/2014/01/29/release.html
+
+なんと、今回のリリースでもプラグインを作れるくらいの情報を提
+供できていません。。。おぉ。。。次回リリースこそは。。。！
+
+他の方は以下のように実装が進んでいます。
+
+  * searchコマンド: 値のメタ情報（名前とか型とか）の出力をサポート
+  * Groonga互換: table_removeコマンドを追加
+  * Groonga互換: column_createコマンドのエラー処理まわりを実装
+  * Groonga互換: 複数ノードからのレスポンスをマージする機能を実装
+
+  * catalog.jsonの自動リロード機能を追加。
+
+  * 3パーティション以上の構成をサポート。
+
+  * HTTPストリーミング機能を実装。
+
+また、関連ツールも合わせてリリースしています。
+
+  * droonga-client gem: RubyからDroongaに接続するライブラリー。
+    droonga-client 0.1.1をリリース。
+  * drntest: Droonga用のテスティングフレームワーク。
+    Drntest 1.1.1をリリース。
+  * drnbench: Droonga用のベンチマークツール。
+    Drnbench 1.0.0をリリース。
+  * chef: Droongaをデプロイするためのchefのレシピ。
+    https://github.com/droonga/chef-cookbooks
+    動くんですが、ドキュメントはありません。。。
+
+
+↑からもうっすら感じると思いますが、chefで複数台構成の
+Droongaシステムをデプロイしてベンチマークをとったりしながら開
+発を進めています。分散することでパフォーマンスが向上すること
+も確認しているので、今後のDroongaにもご期待下さい！
 ```
 
 ### [ ] blogroonga
