@@ -1,3 +1,7 @@
+## Confirm Droonga works well
+
+* [X] Run [tutorial](http://droonga.org/tutorial/) with f-p-d and express-droonga on master and confirm they return the expected result.
+
 ## Publish packages
 
 * [X] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
