@@ -16,7 +16,7 @@
 
 http://droonga.org/news/2014/01/29/release.html
 
-### [ ] groonga-talk
+### [X] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
