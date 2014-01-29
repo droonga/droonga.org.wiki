@@ -13,6 +13,7 @@ Notes:
  * Install express-droonga from the master/HEAD, not npmjsorg. Steps:
    1. Prepare package.json
    2. Modify the source of the express-droonga, like:
+      
           "dependencies": {
             "express": "*",
             "express-droonga": "git://github.com/droonga/express-droonga.git#master"
