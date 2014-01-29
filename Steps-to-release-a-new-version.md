@@ -14,10 +14,10 @@ Notes:
    1. Prepare package.json
    2. Modify the source of the express-droonga, like:
       
-          "dependencies": {
-            "express": "*",
-            "express-droonga": "git://github.com/droonga/express-droonga.git#master"
-          }
+            "dependencies": {
+              "express": "*",
+              "express-droonga": "git://github.com/droonga/express-droonga.git#master"
+            }
       
    3. Install dependencies by `npm install`
 
