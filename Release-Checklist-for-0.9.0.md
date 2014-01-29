@@ -25,6 +25,8 @@ http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 ```text
 Subject: [ANN] Droonga 0.9.0 has been released
 
+Hi,
+
 Droonga project has been released Droonga 0.9.0:
   http://droonga.org/news/2014/01/29/release.html
 
