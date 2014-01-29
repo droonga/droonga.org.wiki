@@ -165,12 +165,9 @@ https://www.facebook.com/groonga
 Share droonga.org entry with attractive message:
 
 ```
-本日、 Droonga 0.9.0 をリリースしました！
-Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
-活発に開発が進められていますので、ぜひ、触ってみてください！
+Droonga 0.9.0 has been released!
 
-リリースのエントリはこちらです:
-http://droonga.org/news/2014/01/29/release.html
+Droonga is a scalable data processing engine. Droonga uses stream oriented processing model. Droonga processes data by pipeline. Many operations such as search, update, group are done in pipeline. The processing model provides flexibility and extensibility. Droonga can also process complex operations by mixing operations. Users can add custom operations to Droonga as Ruby plugins.
 ```
 
 ### [X] Twitter
