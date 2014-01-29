@@ -9,7 +9,7 @@
 
 ### [ ] droonga.org
 
-http://droonga.org/2014/01/29/release.html
+http://droonga.org/news/2014/01/29/release.html
 
 ### [ ] groonga-talk
 
