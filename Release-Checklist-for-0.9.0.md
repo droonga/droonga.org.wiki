@@ -12,17 +12,23 @@
 
 http://droonga.org/news/2014/01/29/release.html
 
-### [ ] groonga-talk
+### [X] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
 http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 
 ```text
-Subject: [ANN] Droonga 0.9.0 has been released
+Subject: [ANN] Droonga 0.9.0
 
-Today we've released Droonga 0.9.0.
-The release announce entry: http://droonga.org/news/2014/01/29/release.html
+Hi,
+
+Droonga project has been released Droonga 0.9.0:
+  http://droonga.org/news/2014/01/29/release.html
+
+
+About Droonga
+-------------
 
 Droonga is a scalable data processing engine, built on top of Groonga.
 It is based on a stream-oriented processing model, so it operates
@@ -31,8 +37,32 @@ The processing model makes Droonga flexible and extensible.
 Droonga can also process complex operations by mixing operations.
 Users can add custom operations to Droonga as Ruby plugins easily.
 
-Now Droonga is under active development.
-Please try Droonga and join us to accelerate the development!
+About this release
+------------------
+
+The release has the following improvements:
+
+  * search: Supported "attributes" for elements of output.
+  * table_remove: Implemented Groonga compatible
+    table_remove command.
+  * column_create: Implemented error handling.
+  * catalog: Supported auto reloading.
+  * Supported reducing responses from two or more nodes for
+    Groonga compatible commands.
+  * Supported three or more partitions.
+  * Supported HTTP streaming.
+  * droonga-client gem: droonga-client 0.1.1 has been
+    released! droonga-client gem is a Ruby client library
+    for Droonga.
+  * drntest: Drntest 1.1.1 has been released! Drntest is a
+    testing framework for Droonga.
+  * drnbench: Drnbench 1.0.0 has been released! Drnbench is
+    a benchmark tool for Droonga.
+  * chef: Droonga related chef cookbooks are created. It is
+    not well documented but works.
+
+
+Thanks,
 ```
 
 ### [X] groonga-dev
