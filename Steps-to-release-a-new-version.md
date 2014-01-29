@@ -1,3 +1,24 @@
+## Confirm that the tutorial is available.
+
+Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/ja/tutorial/)
+) and confirm that it works correctly. Otherwise, stop the release process and fix issues.
+
+Notes:
+
+ * Install fluent-plugin-droonga from the master/HEAD, not rubygems. Steps:
+   1. Clone fluent-plugin-droonga#master.
+   2. Run `bundle install --path vendor/`
+   3. Create gem package by `rake build`
+   4. Install the built gem file by `sudo gem1.9.1 install "path/to/*.gem"
+ * Install express-droonga from the master/HEAD, not npmjsorg. Steps:
+   1. Prepare package.json
+   2. Modify the source of the express-droonga, like:
+          "dependencies": {
+            "express": "*",
+            "express-droonga": "git://github.com/droonga/express-droonga.git#master"
+          }
+   3. Install dependencies by `npm install`
+
 ## Write checklist
 
 See [[Release Checklist for 0.7.0]] as an example.
