@@ -109,7 +109,9 @@ Droonga is a scalable data processing engine, built on top of Groonga. It is bas
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [X] blogroonga (ja)
+
+http://groonga.org/ja/blog/
 
 ```textile
 ---
