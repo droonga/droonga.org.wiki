@@ -23,7 +23,7 @@ groonga-talk@lists.sourceforge.net
 http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 
 ```text
-Subject: [ANN] Droonga 0.9.0 has been released
+Subject: [ANN] Droonga 0.9.0
 
 Hi,
 
