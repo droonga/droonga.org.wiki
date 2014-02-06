@@ -34,9 +34,10 @@ About Droonga
 -------------
 
 Droonga is a scalable data processing engine, based on a stream oriented
-processing model. In many operations (searching, updating, grouping, and
-so on), Droonga processes various data by pipeline. As the result,
-Droonga has large potential around its flexibility and extensibility.
+processing model. The name is originated from "Distributed Groonga". In
+many operations (searching, updating, grouping, and so on), Droonga
+processes various data by pipeline. As the result, Droonga has large
+potential around its flexibility and extensibility.
 Moreover, those features provide high availability for people who
 develop any data processing engine based on Droonga. You can process
 complex operations by mixing operations, and you can add custom
@@ -89,7 +90,8 @@ Droonga 1.0.0以降でも変わらずに利用できる見込みですので、�
 挑戦してみてください！
 
 初の正式版であるDroonga 1.0.0は、2月29日……ではなくて2月28日のリリースを
-予定しています。
+予定しています。1.0.0では他の種類のプラグインについてもAPIを整備し、
+任意の処理を分散できるようになる予定です。乞う御期待！
 ```
 
 ### [ ] blogroonga (en)
@@ -106,7 +108,7 @@ h2. Droonga 0.9.9 has been released
 
 Today we've released "Droonga 0.9.9":http://droonga.org/news/2014/02/09/release.html .
 
-Droonga is a scalable data processing engine, built on top of Groonga. It is based on a stream-oriented processing model, so it operates data (for example, search, update, group, and so on) by pipeline. The processing model makes Droonga flexible and extensible. Droonga can also process complex operations by mixing operations. Users can add custom operations to Droonga as Ruby plugins easily.
+Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga". Yes, it is built on top of Groonga. In many operations (searching, updating, grouping, and so on), Droonga processes various data by pipeline. As the result, Droonga has large potential around its flexibility and extensibility. Moreover, those features provide high availability for people who develop any data processing engine based on Droonga. You can process complex operations by mixing operations, and you can add custom operations to Droonga via plugins written as Ruby-scripts.
 
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
@@ -126,8 +128,9 @@ h2. Droonga 0.9.9 をリリースしました
 "Droonga 0.9.9":http://droonga.org/news/2014/02/09/release.html をリリースしました！
 
 Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
+「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、Droongaは高い柔軟性と拡張性を備えています。
-また、Droongaは既存操作の組み合わせによる複雑な操作にも対応しています。
+また、既存操作の組み合わせによる複雑な操作にも対応しています。
 ユーザーはRubyでプラグインを開発して、独自の操作をDroongaに加える事ができます。
 
 Droonga は現在活発に開発が行われております。
@@ -143,7 +146,7 @@ Share droonga.org entry with attractive message:
 ```
 Droonga 0.9.9 has been released!
 
-Droonga is a scalable data processing engine. Droonga uses stream oriented processing model. Droonga processes data by pipeline. Many operations such as search, update, group are done in pipeline. The processing model provides flexibility and extensibility. Droonga can also process complex operations by mixing operations. Users can add custom operations to Droonga as Ruby plugins.
+Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga". Yes, it is built on top of Groonga. In many operations (searching, updating, grouping, and so on), Droonga processes various data by pipeline. As the result, Droonga has large potential around its flexibility and extensibility. Moreover, those features provide high availability for people who develop any data processing engine based on Droonga. You can process complex operations by mixing operations, and you can add custom operations to Droonga via plugins written as Ruby-scripts.
 ```
 
 ### [ ] Twitter
