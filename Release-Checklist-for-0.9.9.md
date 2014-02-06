@@ -1,0 +1,155 @@
+## Confirm Droonga works well
+
+* [ ] Run [tutorial](http://droonga.org/tutorial/) with f-p-d and express-droonga on master and confirm they return the expected result.
+
+## Publish packages
+
+* [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
+* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [ ] droonga-client http://rubygems.org/gems/droonga-client
+* [ ] drntest http://rubygems.org/gems/drntest
+* [ ] drnbench http://rubygems.org/gems/drnbench
+
+## Announce
+
+### [ ] droonga.org
+
+http://droonga.org/news/2014/02/09/release.html
+
+### [ ] groonga-talk
+
+groonga-talk@lists.sourceforge.net
+
+http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
+
+```text
+Subject: [ANN] Droonga 0.9.9
+
+Hi,
+
+Droonga project has been released Droonga 0.9.9:
+  http://droonga.org/news/2014/02/09/release.html
+
+About Droonga
+-------------
+
+Droonga is a scalable data processing engine, based on a stream oriented
+processing model. In many operations (searching, updating, grouping, and
+so on), Droonga processes various data by pipeline. As the result,
+Droonga has large potential around its flexibility and extensibility.
+Moreover, those features provide high availability for people who
+develop any data processing engine based on Droonga. You can process
+complex operations by mixing operations, and you can add custom
+operations to Droonga via plugins written as Ruby-scripts.
+
+
+About this release
+------------------
+
+The release has the following improvements:
+
+  * search: Supported "attributes" for elements of output.
+  * Plugin APIs around input and output adapters are stabilized.
+    * Now you can develop any Droonga plugin which translates request
+      and response messages, between the Droonga Engine and the client
+      including the Protocol Adapter. See the plugin development
+      tutorial for more details.
+      http://droonga.org/tutorial/plugin-development/
+    * Other type plugins will become developable in near future, so
+      please wait for the next release...
+```
+
+### [ ] groonga-dev
+
+groonga-dev@lists.sourceforge.jp
+
+http://sourceforge.jp/projects/groonga/lists/archive/dev/
+
+```text
+Subject: [ANN] Droonga 0.9.9
+
+須藤です。
+
+今日は年に一度の月初の肉の日ですね！
+Droonga 0.9.9をリリースしました！
+
+リリースアナウンスのエントリー: http://droonga.org/news/2014/02/09/release.html
+
+今日は本来はDroonga 1.0.0のリリースを予定していたのですが、本体の拡張性を
+維持しつつ皆さんに安心して気軽にプラグインを開発していただけるように
+するためには、まだAPIの見直しが必要であるとの結論に達したため、1.0.0の
+リリースを延期して代わりに0.9.9としました。
+
+その代わりといっては何ですが、Droonga Engineとクライアント（Protocol
+Adapterも含む）の間でリクエストとレスポンスのメッセージを変換する
+InputAdapter・OutputAdapterというプラグインについてのみ、開発を行える
+ように先行してAPIとドキュメントを整備しました。
+Droonga 0.9.9用に開発したInputAdapter・OutputAdapterプラグインは
+Droonga 1.0.0以降でも変わらずに利用できる見込みですので、ぜひとも開発に
+挑戦してみてください！
+
+初の正式版であるDroonga 1.0.0は、2月29日……ではなくて2月28日のリリースを
+予定しています。
+```
+
+### [ ] blogroonga (en)
+
+http://groonga.org/blog/
+
+```textile
+---
+layout: post.en
+title: Droonga 0.9.9 has been released
+---
+
+h2. Droonga 0.9.9 has been released
+
+Today we've released "Droonga 0.9.9":http://droonga.org/news/2014/02/09/release.html .
+
+Droonga is a scalable data processing engine, built on top of Groonga. It is based on a stream-oriented processing model, so it operates data (for example, search, update, group, and so on) by pipeline. The processing model makes Droonga flexible and extensible. Droonga can also process complex operations by mixing operations. Users can add custom operations to Droonga as Ruby plugins easily.
+
+Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
+```
+
+### [ ] blogroonga (ja)
+
+http://groonga.org/ja/blog/
+
+```textile
+---
+layout: post.ja
+title: Droonga 0.9.9 をリリースしました
+---
+
+h2. Droonga 0.9.9 をリリースしました
+
+"Droonga 0.9.9":http://droonga.org/news/2014/02/09/release.html をリリースしました！
+
+Droongaは、ストリーム指向の処理モデルを採用したスケーラブルなデータ処理エンジンです。
+検索、更新、集約などの多くの操作がパイプラインを通じて行われるこのモデルにより、Droongaは高い柔軟性と拡張性を備えています。
+また、Droongaは既存操作の組み合わせによる複雑な操作にも対応しています。
+ユーザーはRubyでプラグインを開発して、独自の操作をDroongaに加える事ができます。
+
+Droonga は現在活発に開発が行われております。
+興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
+```
+
+### [ ] facebook
+
+https://www.facebook.com/groonga
+
+Share droonga.org entry with attractive message:
+
+```
+Droonga 0.9.9 has been released!
+
+Droonga is a scalable data processing engine. Droonga uses stream oriented processing model. Droonga processes data by pipeline. Many operations such as search, update, group are done in pipeline. The processing model provides flexibility and extensibility. Droonga can also process complex operations by mixing operations. Users can add custom operations to Droonga as Ruby plugins.
+```
+
+### [ ] Twitter
+
+https://twitter.com/groonga
+
+```text
+Droonga 0.9.9 is out! Droonga is a scalable data processing engine. http://droonga.org/news/2014/02/09/release.html
+```
