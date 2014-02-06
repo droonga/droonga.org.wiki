@@ -50,7 +50,7 @@ About this release
 The release has the following improvements:
 
   * search: Supported "attributes" for elements of output.
-  * Plugin APIs around input and output adapters are stabilized.
+  * APIs for Adapter plugins are stabilized.
     * Now you can develop any Droonga plugin which translates request
       and response messages, between the Droonga Engine and the client
       including the Protocol Adapter. See the plugin development
@@ -83,11 +83,10 @@ Droonga 0.9.9をリリースしました！
 
 その代わりといっては何ですが、Droonga Engineとクライアント（Protocol
 Adapterも含む）の間でリクエストとレスポンスのメッセージを変換する
-InputAdapter・OutputAdapterというプラグインについてのみ、開発を行える
-ように先行してAPIとドキュメントを整備しました。
-Droonga 0.9.9用に開発したInputAdapter・OutputAdapterプラグインは
-Droonga 1.0.0以降でも変わらずに利用できる見込みですので、ぜひとも開発に
-挑戦してみてください！
+Adapterというプラグインについてのみ、開発を行えるように先行してAPIと
+ドキュメントを整備しました。
+Droonga 0.9.9用に開発したAdapterプラグインはDroonga 1.0.0以降でも
+変わらずに利用できる見込みですので、ぜひとも開発に挑戦してみてください！
 
 初の正式版であるDroonga 1.0.0は、2月29日……ではなくて2月28日のリリースを
 予定しています。1.0.0では他の種類のプラグインについてもAPIを整備し、
