@@ -1,7 +1,7 @@
 ## Confirm Droonga works well
 
 * [x(on 2014-02-07)] Run [basic tutorial](http://droonga.org/tutorial/basic/) with f-p-d and express-droonga on master and confirm they return the expected result.
-* [ ] Run [plugin development tutorial](http://droonga.org/tutorial/plugin-development/adapter/). (0.9.9 only)
+* [x(on 2014-02-07)] Run [plugin development tutorial](http://droonga.org/tutorial/plugin-development/adapter/). (0.9.9 only)
 
 ## Publish packages
 
