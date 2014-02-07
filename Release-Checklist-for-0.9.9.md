@@ -58,6 +58,10 @@ The release has the following improvements:
       http://droonga.org/tutorial/plugin-development/
     * Other type plugins will become developable in near future, so
       please wait for the next release...
+ * The built-in REST interface of the express-droonga generates
+   queries more intelligently. For example, the search query for
+   the URL "http://localhost:3000/droonga/tables/Store" will be
+   named as "stores" from the table name automatically.
 ```
 
 ### [ ] groonga-dev
