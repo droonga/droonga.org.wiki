@@ -5,15 +5,15 @@
 
 ## Publish packages
 
-* [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
-* [ ] express-droonga https://npmjs.org/package/express-droonga
-* [ ] droonga-client http://rubygems.org/gems/droonga-client
-* [ ] drntest http://rubygems.org/gems/drntest
-* [ ] drnbench http://rubygems.org/gems/drnbench
+* [x] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
+* [x] express-droonga https://npmjs.org/package/express-droonga
+* [x] droonga-client http://rubygems.org/gems/droonga-client
+* [x(not needed)] drntest http://rubygems.org/gems/drntest
+* [x(not needed)] drnbench http://rubygems.org/gems/drnbench
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 http://droonga.org/news/2014/02/09/release.html
 
@@ -65,11 +65,13 @@ The release has the following improvements:
    named as "stores" from the table name automatically.
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
 http://sourceforge.jp/projects/groonga/lists/archive/dev/
+
+Sorry... I didn't use the content...
 
 ```text
 Subject: [ANN] Droonga 0.9.9
@@ -141,7 +143,7 @@ Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
