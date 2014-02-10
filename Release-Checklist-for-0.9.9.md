@@ -106,7 +106,7 @@ Droonga 0.9.9用に開発したAdapterプラグインはDroonga 1.0.0以降で�
 任意の処理を分散できるようになる予定です。乞う御期待！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -125,7 +125,7 @@ Droonga is a scalable data processing engine, based on a stream oriented process
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
