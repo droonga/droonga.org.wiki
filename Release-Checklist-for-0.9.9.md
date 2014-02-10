@@ -26,10 +26,16 @@ http://sourceforge.net/mailarchive/forum.php?forum_name=groonga-talk
 ```text
 Subject: [ANN] Droonga 0.9.9
 
+
 Hi,
 
 Droonga project has been released Droonga 0.9.9:
   http://droonga.org/news/2014/02/09/release.html
+
+We have decided to postpone 1.0.0 release.
+Because we need some work to stabilize APIs of plugin, which must be done for 1.0.0.
+1.0.0 will be released at 28 February.
+Instead, we have released 0.9.9.
 
 About Droonga
 -------------
@@ -48,7 +54,7 @@ operations to Droonga via plugins written as Ruby-scripts.
 About this release
 ------------------
 
-The release has the following improvements:
+The release 0.9.9 has the following improvements:
 
   * search: Supported "attributes" for elements of output.
   * APIs for Adapter plugins are stabilized.
@@ -62,7 +68,7 @@ The release has the following improvements:
  * The built-in REST interface of the express-droonga generates
    queries more intelligently. For example, the search query for
    the URL "http://localhost:3000/droonga/tables/Store" will be
-   named as "stores" from the table name automatically.
+   named as "stores" from the table name automatically. 
 ```
 
 ### [x] groonga-dev
