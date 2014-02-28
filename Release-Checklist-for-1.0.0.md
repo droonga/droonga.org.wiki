@@ -77,8 +77,8 @@ The release 1.0.0. has the following improvements:
    See the plugin development tutorial for the handling phase for more details.
    http://droonga.org/tutorial/plugin-development/handler/
  * Declaration style of plugins is changed a little.
-   You have to migrate your plugin s written for Droonga 0.9.9.
-   (However you'll complete it with just a tiny modification.)
+   You should migrate your plugin s written for Droonga 0.9.9 as soon as
+   possible.
 
 For more details, see the release entry.
 ```
@@ -105,10 +105,7 @@ Droonga 1.0.0.をリリースしました！
 Droonga 1.0.0では、データストレージの近くで機能するプラグインを開発するための
 プラグインAPIが整備されました。データベースの読み書きを伴う機能をプラグインに
 含められるようになりました。これにより、任意の処理をDroonga上で分散処理させる
-ことができます。
-
-その他、Droonga 0.9.9とは非互換な変更もあります。詳細はリリースアナウンスの
-エントリーを参照して下さい。
+ことができます。詳細はリリースアナウンスのエントリーを参照して下さい。
 
 今後もさらにAPIを整備していき、分散や集約の仕方の細かい制御もプラグインで
 拡張できるようにしていく予定です。乞う御期待！
