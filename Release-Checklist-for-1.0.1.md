@@ -53,12 +53,16 @@ About this release
 The release 1.0.1 has the following improvements:
 
  * More documents around plugin APIs are now available.
- * Some documented features of the `catalog.json` are actually implemented. For example:
- * Connections to other Droonga Engine nodes are automatically re-established correctly.
- * The HTTP server application bundled to the express-droonga becomes more useful.
+ * Some documented features of the `catalog.json` are actually
+   implemented.
+ * Connections to other Droonga Engine nodes are automatically
+   re-established correctly.
+ * Some improvoments around the "search" command.
+ * The HTTP server application bundled to the express-droonga becomes
+   more useful.
  * And some bugfixes.
 
-Related projects are also released. For example:
+Related projects are also released.
 
  * Droonga-client-ruby: a new command `droonga-send` is available just for sending requests and ignoring responses.
  * Drntest: Custom `catalog.json` for each test is avialable.
