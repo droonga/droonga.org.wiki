@@ -8,7 +8,7 @@ Notes:
  * Install fluent-plugin-droonga from the master/HEAD, not rubygems. Steps:
    1. Clone fluent-plugin-droonga#master. `git clone https://github.com/droonga/fluent-plugin-droonga.git`
    2. `cd` to the repository. `cd fluent-plugin-droonga`
-   3. Run `bundle install --path vendor/`
+   3. Run `bundle install --path vendor/` or `bundle update`
    4. Create gem package by `bundle exec rake build`
    5. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
  * Install express-droonga from the master/HEAD, not npmjsorg. Steps:
