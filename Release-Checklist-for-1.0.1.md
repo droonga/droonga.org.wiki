@@ -8,6 +8,7 @@
 
 * [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
 * [ ] express-droonga https://npmjs.org/package/express-droonga
+* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [ ] droonga-client http://rubygems.org/gems/droonga-client
 * [ ] drntest http://rubygems.org/gems/drntest
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
