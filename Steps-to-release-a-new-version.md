@@ -11,6 +11,10 @@ Notes:
    3. Run `bundle install --path vendor/` or `bundle update`
    4. Create gem package by `bundle exec rake build`
    5. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
+ * Install droonga-http-server from the master/HEAD, not npmjsorg. Steps:
+   1. Clone droonga-http-server#master. `git clone https://github.com/droonga/droonga-http-server.git`
+   2. `cd` to the repository. `cd droonga-http-server`
+   3. Install dependencies by `npm install`
  * Install express-droonga from the master/HEAD, not npmjsorg. Steps:
    1. Prepare package.json
    2. Modify the source of the express-droonga, like:
