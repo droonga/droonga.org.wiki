@@ -107,7 +107,7 @@ Droonga 1.0.1では、1.0.0で間に合わなかったcatalog.jsonの諸機能�
 いく予定です。これからのDroongaにも、是非ご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -126,7 +126,7 @@ Droonga is a scalable data processing engine, based on a stream oriented process
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
