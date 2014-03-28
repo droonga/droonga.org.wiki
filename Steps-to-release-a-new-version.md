@@ -35,7 +35,7 @@ See [[Release Checklist for 0.7.0]] as an example.
 #### fluent-plugin-droonga
 
 ```
-$ make release
+$ rake release
 ```
 
 The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org via [fluent-plugin-droonga's page](http://rubygems.org/gems/fluent-plugin-droonga).
