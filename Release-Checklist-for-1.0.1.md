@@ -15,11 +15,11 @@
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 http://droonga.org/news/2014/03/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -76,7 +76,7 @@ For more details, see the release entry:
   http://droonga.org/news/2014/03/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
