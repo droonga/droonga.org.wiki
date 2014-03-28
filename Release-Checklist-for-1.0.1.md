@@ -1,14 +1,14 @@
 ## Confirm Droonga works well
 
-* [ ] Run [basic tutorial](http://droonga.org/tutorial/basic/) with f-p-d and express-droonga on master and confirm they return the expected result.
+* [x] Run [basic tutorial](http://droonga.org/tutorial/basic/) with f-p-d and express-droonga on master and confirm they return the expected result.
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/plugin-development/adapter/).
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/plugin-development/handler/).
 
 ## Publish packages
 
-* [ ] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
-* [ ] express-droonga https://npmjs.org/package/express-droonga
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] fluent-plugin-droonga http://rubygems.org/gems/fluent-plugin-droonga
+* [x] express-droonga https://npmjs.org/package/express-droonga
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [ ] droonga-client http://rubygems.org/gems/droonga-client
 * [ ] drntest http://rubygems.org/gems/drntest
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
