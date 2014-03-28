@@ -59,13 +59,17 @@ The release 1.0.1 has the following improvements:
  * Connections to other Droonga Engine nodes are automatically
    re-established correctly.
  * Some improvoments around the "search" command.
+ * A new npm package "droonga-http-server" is available as an HTTP protocol
+   adapter frontend. You don't have to write your "application.js" and
+   "package.json" anymore.
  * The HTTP server application bundled to the express-droonga becomes
    more useful.
  * And some bugfixes.
 
 Related projects are also released.
 
- * Droonga-client-ruby: a new command `droonga-send` is available just for sending requests and ignoring responses.
+ * Droonga-client-ruby: a new command `droonga-send` is available just
+   for sending requests and ignoring responses.
  * Drntest: Custom `catalog.json` for each test is avialable.
 
 For more details, see the release entry:
@@ -90,8 +94,9 @@ Subject: [ANN] Droonga 1.0.1
 
 Droonga 1.0.1では、1.0.0で間に合わなかったcatalog.jsonの諸機能の
 実装が進んでいる他、複数のノードに分散した時の動作など、全体的な
-安定性が改善されています。詳細はリリースアナウンスのエントリーを
-参照して下さい。
+安定性が改善されています。また、HTTP Protocol Adapterを簡単に
+利用できるよう、フロントエンド用のパッケージを提供するようにしました。
+詳細はリリースアナウンスのエントリーを参照して下さい。
 
 また、1.0.0のリリース以後、プラグイン開発者向けドキュメントの充実を
 図っています。チュートリアルやリファレンスが用意されていなかった部分に
