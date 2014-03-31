@@ -11,6 +11,7 @@
 * [x] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [x] droonga-client http://rubygems.org/gems/droonga-client
 * [x] drntest http://rubygems.org/gems/drntest
+* [x] grn2drn http://rubygems.org/gems/grn2drn
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
 
 ## Announce
