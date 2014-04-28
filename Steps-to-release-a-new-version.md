@@ -38,7 +38,11 @@ See [[Release Checklist for 0.7.0]] as an example.
 $ rake release
 ```
 
-The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org via [droonga-engine's page](http://rubygems.org/gems/droonga-engine).
+The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org.
+
+ * [droonga-engine](http://rubygems.org/gems/droonga-engine)
+ * [droonga-client](http://rubygems.org/gems/droonga-client)
+ * [drntest](http://rubygems.org/gems/drntest)
 
 Then make sure that the latest release is actually installable.
 
@@ -59,7 +63,10 @@ $ git push --tags
 $ npm publish
 ```
 
-Then, make sure that the latest release is correctly published to the npmjs.org via [express-droonga's page](https://npmjs.org/package/express-droonga) or [Recently Updated list in the home](https://npmjs.org/).
+Then, make sure that the latest release is correctly published to the npmjs.org via project pages or [Recently Updated list in the home](https://npmjs.org/).
+
+ * [express-droonga](https://npmjs.org/package/express-droonga)
+ * [droonga-http-server](https://npmjs.org/package/droonga-http-server)
 
 Then make sure that the latest release is actually installable.
 
