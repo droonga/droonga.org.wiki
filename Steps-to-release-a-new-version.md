@@ -5,9 +5,9 @@ Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/
 
 Notes:
 
- * Install fluent-plugin-droonga from the master/HEAD, not rubygems. Steps:
-   1. Clone fluent-plugin-droonga#master. `git clone https://github.com/droonga/fluent-plugin-droonga.git`
-   2. `cd` to the repository. `cd fluent-plugin-droonga`
+ * Install droonga-engine from the master/HEAD, not rubygems. Steps:
+   1. Clone droonga-engine#master. `git clone https://github.com/droonga/droonga-engine.git`
+   2. `cd` to the repository. `cd droonga-engine`
    3. Run `bundle install --path vendor/` or `bundle update`
    4. Create gem package by `bundle exec rake build`
    5. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
@@ -32,21 +32,21 @@ See [[Release Checklist for 0.7.0]] as an example.
 
 ## Create tags and publish package
 
-#### fluent-plugin-droonga
+#### droonga-engine
 
 ```
 $ rake release
 ```
 
-The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org via [fluent-plugin-droonga's page](http://rubygems.org/gems/fluent-plugin-droonga).
+The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org via [droonga-engine's page](http://rubygems.org/gems/droonga-engine).
 
 Then make sure that the latest release is actually installable.
 
 ```
-$ gem install fluent-plugin-droonga
+$ gem install droonga-engine
 ```
 
-After all you should bump the version embedded in the "fluent-plugin-droonga.gemspec" for the next release.
+After all you should bump the version embedded in the "droonga-engine.gemspec" for the next release.
 
 
 #### express-droonga and droonga-http-server
