@@ -40,8 +40,6 @@ About Droonga
 -------------
 
 Droonga is a scalable data processing engine, based on a stream oriented
-processing model.
-Droonga is a scalable data processing engine, based on a stream oriented
 processing model. In many operations (searching, updating, grouping, and
 so on), Droonga processes various data by pipeline. As the result,
 Droonga has large potential around its flexibility and extensibility.
@@ -53,26 +51,19 @@ operations to Droonga via plugins written as Ruby-scripts.
 About this release
 ------------------
 
-The release 1.0.2 has the following improvements:
+There are two large topics on the release 1.0.2.
 
- * More documents around plugin APIs are now available.
- * Some documented features of the `catalog.json` are actually
-   implemented.
- * Connections to other Droonga Engine nodes are automatically
-   re-established correctly.
- * Some improvoments around the "search" command.
- * A new npm package "droonga-http-server" is available as an HTTP protocol
-   adapter frontend. You don't have to write your "application.js" and
-   "package.json" anymore.
- * The HTTP server application bundled to the express-droonga becomes
-   more useful.
- * And some bugfixes.
+The most important topic on this release is that the core component
+aka Droonga Engine becomes fluentd-free. As the result, the project
+(and gem package) "fluent-plugin-droonga" is renamed to "droonga-engine".
+Of course the compatibility of the protocol is still there.
 
-Related projects are also released.
+And, now Droonga has better compatibility to Groonga. Moreover there
+is a new tutorial for Groonga users aiming to migrate from Groonga to
+Droonga. Droonga is still under development, but it already can work
+as a Groonga with the replication feature. Feel free to try it on!
 
- * Droonga-client-ruby: a new command `droonga-send` is available just
-   for sending requests and ignoring responses.
- * Drntest: Custom `catalog.json` for each test is avialable.
+http://droonga.org/tutorial/groonga/
 
 For more details, see the release entry:
   http://droonga.org/news/2014/04/29/release.html
