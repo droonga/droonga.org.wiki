@@ -1,23 +1,23 @@
 ## Confirm Droonga works well
 
-* [ ] Run [basic tutorial](http://droonga.org/tutorial/basic/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [Groonga tutorial](http://droonga.org/tutorial/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [basic tutorial](http://droonga.org/tutorial/basic/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [Groonga tutorial](http://droonga.org/tutorial/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/plugin-development/adapter/).
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/plugin-development/handler/).
 
 ## Publish packages
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
-* [ ] express-droonga https://npmjs.org/package/express-droonga
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
-* [ ] droonga-client http://rubygems.org/gems/droonga-client
-* [ ] drntest http://rubygems.org/gems/drntest
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] express-droonga https://npmjs.org/package/express-droonga
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] droonga-client http://rubygems.org/gems/droonga-client
+* [x] drntest http://rubygems.org/gems/drntest
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 http://droonga.org/news/2014/04/29/release.html
 
