@@ -21,7 +21,7 @@
 
 http://droonga.org/news/2014/04/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -70,7 +70,7 @@ For more details, see the release entry:
   http://droonga.org/news/2014/04/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -104,7 +104,7 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -125,7 +125,7 @@ Good news! Droonga 1.0.2 has better compatibility to Groonga. Some basic command
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
@@ -150,7 +150,7 @@ Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
@@ -166,7 +166,7 @@ Good news! Droonga 1.0.2 has better compatibility to Groonga. Some basic command
 http://droonga.org/tutorial/groonga/
 ```
 
-### [ ] Twitter
+### [x] Twitter
 
 https://twitter.com/groonga
 
