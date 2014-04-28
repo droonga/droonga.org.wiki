@@ -54,9 +54,10 @@ About this release
 There are two large topics on the release 1.0.2.
 
 The most important topic on this release is that the core component
-aka Droonga Engine becomes fluentd-free. As the result, the project
-(and gem package) "fluent-plugin-droonga" is renamed to "droonga-engine".
-Of course the compatibility of the protocol is still there.
+aka Droonga Engine becomes Fluentd-free. As the result, the project
+(and the Gem package) "fluent-plugin-droonga" is renamed to
+"droonga-engine". Of course the compatibility of the protocol is still
+there.
 
 And, now Droonga has better compatibility to Groonga. Moreover there
 is a new tutorial for Groonga users aiming to migrate from Groonga to
@@ -81,23 +82,26 @@ Subject: [ANN] Droonga 1.0.2
 結城です。
 
 本日、Droonga 1.0.2をリリースしました！
-2月は変則的なリリースでしたが、今月からは平常通りの肉の日リリースとなります。
-
 リリースアナウンスのエントリー: http://droonga.org/news/2014/04/29/release.html
 
-Droonga 1.0.2では、1.0.0で間に合わなかったcatalog.jsonの諸機能の
-実装が進んでいる他、複数のノードに分散した時の動作など、全体的な
-安定性が改善されています。また、HTTP Protocol Adapterを簡単に
-利用できるよう、フロントエンド用のパッケージを提供するようにしました。
-詳細はリリースアナウンスのエントリーを参照して下さい。
+今回のリリースでは2つの大きなトピックがあります。
 
-また、1.0.0のリリース以後、プラグイン開発者向けドキュメントの充実を
-図っています。チュートリアルやリファレンスが用意されていなかった部分に
-ついてドキュメント化が進んだり、日本語訳が増えていたりしますので、
-より取っつきやすくなっているのではないでしょうか。
+まず1点目として、Droonga Engineの実装がFluentdに依存しなくなりました。
+このため、Gemパッケージの名前が「fluent-plugin-droonga」から
+「droonga-engine」へと変わりました。
+（通信プロトコルとしては今まで通りfluentプロトコルを使用します。）
 
-今後もさらに実装とドキュメントの整備を進め、完成度や実用性を高めて
-いく予定です。これからのDroongaにも、是非ご期待下さい！
+2点目として、GroongaのHTTPサーバとの互換性が向上しました。
+今回のリリースではセットアップの手順が簡素化されてきたのに加えて、
+Groonga互換機能の拡充により、すでにGroongaをお使いの方には
+Groonga HTTPサーバと同じ感覚でお使いいただけるようになってきています。
+Groongaユーザ向けのチュートリアルも新たに用意しましたので、
+ぜひ一度お試しください。
+
+http://droonga.org/tutorial/groonga/
+
+Droongaは今後もさらに実装とドキュメントの整備を進め、完成度や実用性を
+高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
 ### [ ] blogroonga (en)
