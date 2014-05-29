@@ -3,6 +3,8 @@
 Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/ja/tutorial/)
 ) and confirm that it works correctly. Otherwise, stop the release process and fix issues.
 
+[[Setup testing environment]] at first.
+
 Notes:
 
  * Install droonga-engine from the master/HEAD, not rubygems. Steps:
