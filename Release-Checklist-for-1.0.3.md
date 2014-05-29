@@ -12,7 +12,7 @@ Gem
 
 * [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [x] droonga-client http://rubygems.org/gems/droonga-client
-* [ ] drntest http://rubygems.org/gems/drntest
+* [x] drntest http://rubygems.org/gems/drntest
 * [ ] drndump http://rubygems.org/gems/drndump
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
