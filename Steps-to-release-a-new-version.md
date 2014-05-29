@@ -24,14 +24,14 @@ Notes:
               "express-droonga": "git://github.com/droonga/express-droonga.git#master"
             }
    4. Install dependencies by `sudo npm install -g`
- * Install drndump from the master/HEAD, not rubygems. Steps:
-   1. Clone drndump#master. `git clone https://github.com/droonga/drndump.git`
-   2. `cd` to the repository. `cd drndump`
-   3. Create gem package by `bundle exec rake build`
-   4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
  * Install droonga-client from the master/HEAD, not rubygems. Steps:
    1. Clone droonga-client-ruby#master. `git clone https://github.com/droonga/droonga-client-ruby.git`
    2. `cd` to the repository. `cd droonga-client-ruby`
+   3. Create gem package by `bundle exec rake build`
+   4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
+ * Install drndump from the master/HEAD, not rubygems. Steps:
+   1. Clone drndump#master. `git clone https://github.com/droonga/drndump.git`
+   2. `cd` to the repository. `cd drndump`
    3. Create gem package by `bundle exec rake build`
    4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem"`
 
