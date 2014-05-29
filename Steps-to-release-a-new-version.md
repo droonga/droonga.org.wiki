@@ -17,17 +17,13 @@ Notes:
  * Install droonga-http-server from the master/HEAD, not npmjsorg. Steps:
    1. Clone droonga-http-server#master. `git clone https://github.com/droonga/droonga-http-server.git`
    2. `cd` to the repository. `cd droonga-http-server`
-   3. Install dependencies by `npm install`
- * Install express-droonga from the master/HEAD, not npmjsorg. Steps:
-   1. Prepare package.json
-   2. Modify the source of the express-droonga, like:
+   3. Modify the source of the express-droonga, like:
       
             "dependencies": {
               "express": "*",
               "express-droonga": "git://github.com/droonga/express-droonga.git#master"
             }
-      
-   3. Install dependencies by `npm install`
+   4. Install dependencies by `npm install`
 
 ## Write checklist
 
