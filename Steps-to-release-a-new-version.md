@@ -6,7 +6,7 @@ Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/
 Notes:
 
  * Install droonga-engine from the master/HEAD, not rubygems. Steps:
-   1. Install required packages. `sudo apt-get install git; sudo gem install bundler`
+   1. Install required packages. `sudo apt-get install git; sudo gem1.9.1 install bundler`
    2. Clone droonga-engine#master. `git clone https://github.com/droonga/droonga-engine.git`
    3. `cd` to the repository. `cd droonga-engine`
    4. Run `bundle install --path vendor/` or `bundle update`
