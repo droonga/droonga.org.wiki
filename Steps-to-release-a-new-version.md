@@ -28,7 +28,7 @@ Notes:
 
 ## Write checklist
 
-See [[Release Checklist for 0.7.0]] as an example.
+See [[Release Checklist for 1.0.3]] as an example.
 
 ## Create tags and publish package
 
@@ -40,9 +40,13 @@ $ rake release
 
 The command creates a tag and publish the package to the rubygems.org automatically. Then, make sure that the latest release is correctly published to the rubygems.org.
 
- * [droonga-engine](http://rubygems.org/gems/droonga-engine)
  * [droonga-client](http://rubygems.org/gems/droonga-client)
+ * [droonga-engine](http://rubygems.org/gems/droonga-engine)
+ * [droonga-message-pack-packer](http://rubygems.org/gems/droonga-message-pack-packer)
+ * [drnbench](http://rubygems.org/gems/drnbench)
+ * [drndump](http://rubygems.org/gems/drndump)
  * [drntest](http://rubygems.org/gems/drntest)
+ * [grn2drn](http://rubygems.org/gems/grn2drn)
 
 Then make sure that the latest release is actually installable.
 
