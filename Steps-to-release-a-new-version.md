@@ -90,6 +90,16 @@ Update them:
  * reference/index.md (current, next, and list of old versions)
  * tutorial/index.md (current, next, and list of old versions)
 
+Copy reference and tutorial for the next version.
+
+    # current_version=1.0.3
+    # next_version=1.0.4
+    # cp -r reference/$current_version reference/$next_version
+    # cp -r tutorial/$current_version tutorial/$next_version
+    # bundle exec rake
+    # git add reference/$next_version tutorial/$next_version ja
+    # git commit
+
 ## Announce the release
 
  * groonga-talk mailing list: groonga-talk@lists.sourceforge.net
