@@ -1,14 +1,14 @@
 ## Confirm Droonga works well
 
-* [ ] Run [initial tutorial](http://droonga.org/tutorial/1.0.3/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.3/dump-restore/).
-* [ ] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.3/add-replica/).
+* [x] Run [initial tutorial](http://droonga.org/tutorial/1.0.3/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.3/dump-restore/).
+* [x] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.3/add-replica/).
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/1.0.3/plugin-development/adapter/). (not needed)
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/1.0.3/plugin-development/handler/). (not needed)
 
 ## Publish packages
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] express-droonga https://npmjs.org/package/express-droonga
 * [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [ ] droonga-client http://rubygems.org/gems/droonga-client
