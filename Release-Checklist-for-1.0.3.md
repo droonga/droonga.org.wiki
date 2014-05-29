@@ -14,7 +14,7 @@ Gem
 * [x] droonga-client http://rubygems.org/gems/droonga-client
 * [x] drntest http://rubygems.org/gems/drntest
 * [x] drndump http://rubygems.org/gems/drndump
-* [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer
+* [x] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
 
@@ -31,7 +31,7 @@ Update list of releases for tutorials and reference also!
 
 http://droonga.org/news/2014/05/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -76,7 +76,7 @@ For more details, see new tutorials and the release entry:
   http://droonga.org/news/2014/05/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
