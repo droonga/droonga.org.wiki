@@ -23,7 +23,7 @@ Notes:
               "express": "*",
               "express-droonga": "git://github.com/droonga/express-droonga.git#master"
             }
-   4. Install dependencies by `npm install`
+   4. Install dependencies by `sudo npm install -g`
 
 ## Write checklist
 
