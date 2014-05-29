@@ -92,13 +92,13 @@ Update them:
 
 Copy reference and tutorial for the next version.
 
-    # current_version=1.0.3
-    # next_version=1.0.4
-    # cp -r reference/$current_version reference/$next_version
-    # cp -r tutorial/$current_version tutorial/$next_version
-    # bundle exec rake
-    # git add reference/$next_version tutorial/$next_version ja
-    # git commit
+    $ current_version=1.0.3
+    $ next_version=1.0.4
+    $ cp -r reference/$current_version reference/$next_version
+    $ cp -r tutorial/$current_version tutorial/$next_version
+    $ bundle exec rake
+    $ git add reference/$next_version tutorial/$next_version ja
+    $ git commit
 
 ## Announce the release
 
