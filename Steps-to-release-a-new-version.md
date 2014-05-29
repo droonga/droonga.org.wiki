@@ -96,10 +96,12 @@ Copy reference and tutorial for the next version.
     $ next_version=1.0.4
     $ cp -r reference/$current_version reference/$next_version
     $ cp -r tutorial/$current_version tutorial/$next_version
+    $ find reference -name "*~" | xargs rm
+    $ find tutorial -name "*~" | xargs rm
     $ git add reference/$next_version tutorial/$next_version
     $ bundle exec rake
-    $ find _po -name *.po | grep -v -E "(\.edit|vendor)" | grep $next_version | xargs git add
-    $ find _po -name *.md | grep $next_version | xargs git add
+    $ find _po -name "*.po" | grep -v -E "(\.edit|vendor|~)" | grep $next_version | xargs git add
+    $ find ja -name "*.md" | grep $next_version | xargs git add
     $ git commit
 
 ## Announce the release
