@@ -94,15 +94,24 @@ Copy reference and tutorial for the next version.
 
     $ current_version=1.0.3
     $ next_version=1.0.4
-    $ for target in reference tutorial; do \
+    $ targets="reference tutorial"
+    $ for target in $targets; do \
+        rm -r $target/$next_version; \
         cp -r $target/$current_version $target/$next_version; \
         find $target -name "*~" | xargs rm; \
-        git add $target/$next_version;
       done
     $ bundle exec rake
-    $ find _po -name "*.po" | grep -v -E "(\.edit|vendor|~)" | grep $next_version | xargs git add
+    $ grep -r -E "\{\{ *site\.droonga_version *\}\}" $targets _po ja | \
+        cut -d ":" -f 1 | sort | uniq | grep $current_version | \
+        xargs sed -i -r -e "s/\{\{ *site\.droonga_version *\}\}/$current_version/g"
+    $ for target in $targets; do \
+        git add $target/$next_version;
+      done
+    $ find _po -name "*.po" | grep -v -E "(\.edit|\.pot|vendor|~)" | grep $next_version | xargs git add
     $ find ja -name "*.md" | grep $next_version | xargs git add
-    $ git commit
+    $ git commit -m "Add API documents for the next version $next_version"
+    $ git status | grep modified: | grep $current_version | cut -d ":" -f 2 | xargs git add
+    $ git commit -m "Substantiate version number in old documents for $current_version"
 
 ## Announce the release
 
