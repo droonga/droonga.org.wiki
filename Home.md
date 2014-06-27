@@ -2,6 +2,7 @@
 
 [[Steps to release a new version]]
 
+ * [[Release Checklist for 1.0.4]]
  * [[Release Checklist for 1.0.3]]
  * [[Release Checklist for 1.0.2]]
  * [[Release Checklist for 1.0.1]]
