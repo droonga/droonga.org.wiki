@@ -31,7 +31,7 @@ Update list of releases for tutorials and reference also!
 
 http://droonga.org/news/2014/06/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -73,7 +73,7 @@ For more details, see tutorials and the release entry:
   http://droonga.org/news/2014/06/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -100,7 +100,7 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -122,7 +122,7 @@ See tutorials: "how to dump and restore":http://droonga.org/tutorial/1.0.4/dump-
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
