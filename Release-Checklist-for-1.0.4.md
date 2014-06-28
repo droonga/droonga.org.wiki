@@ -10,7 +10,7 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
 * [ ] drntest http://rubygems.org/gems/drntest (not needed)
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
@@ -21,11 +21,11 @@ Gem
 Npm
 
 * [ ] droonga-http-server https://npmjs.org/package/droonga-http-server (not needed)
-* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 Update list of releases for tutorials and reference also!
 
