@@ -1,7 +1,7 @@
 ## Confirm Droonga works well
 
 * [x] Run [initial tutorial](http://droonga.org/tutorial/1.0.4/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.4/dump-restore/).
+* [x] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.4/dump-restore/).
 * [ ] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.4/add-replica/).
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/1.0.4/plugin-development/adapter/). (not needed)
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/1.0.4/plugin-development/handler/). (not needed)
