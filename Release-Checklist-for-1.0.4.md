@@ -145,7 +145,7 @@ Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
@@ -162,7 +162,7 @@ http://droonga.org/tutorial/1.0.4/dump-restore/
 http://droonga.org/tutorial/1.0.4/add-replica/
 ```
 
-### [ ] Twitter
+### [x] Twitter
 
 https://twitter.com/groonga
 
