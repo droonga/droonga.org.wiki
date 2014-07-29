@@ -31,7 +31,7 @@ Update list of releases for tutorials and reference also!
 
 http://droonga.org/news/2014/07/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -69,7 +69,7 @@ For more details, see the release entry:
   http://droonga.org/news/2014/07/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -101,7 +101,7 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -122,7 +122,7 @@ Droonga becomes more safe, more usable.
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
@@ -149,14 +149,14 @@ Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
 
 ```
-Droonga 1.0.5 has been released! This is our first major release.
+Droonga 1.0.5 has been released!
 
 Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga".
 
@@ -164,7 +164,7 @@ On this release, some stability issues are fixed.
 Droonga becomes more safe, more usable.
 ```
 
-### [ ] Twitter
+### [x] Twitter
 
 https://twitter.com/groonga
 
