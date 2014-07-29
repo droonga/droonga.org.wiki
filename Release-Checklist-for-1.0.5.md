@@ -63,13 +63,9 @@ add custom operations to Droonga via plugins written as Ruby-scripts.
 About this release
 ------------------
 
-The most important topic on this release is that new command line
-tools to modify cluster composition easily. You don't need to run
-various commands again and again anymore.
-
-For more details, see tutorials and the release entry:
-  http://droonga.org/tutorial/1.0.5/dump-restore/
-  http://droonga.org/tutorial/1.0.5/add-replica/
+On this release, some stability issues are fixed.
+Droonga becomes more safe, more usable.
+For more details, see the release entry:
   http://droonga.org/news/2014/07/29/release.html
 ```
 
@@ -88,13 +84,8 @@ Subject: [ANN] Droonga 1.0.5
 リリースアナウンスのエントリー:
   http://droonga.org/news/2014/07/29/release.html
 
-今回のリリースでの注目点は、クラスタ構成を変更するための新しい
-コマンドラインツール群が加わった事です。ノード構成の変更が、
-専用のコマンドラインツールで簡単に行えるようになりました。
-詳しくは以下の新しいチュートリアルを参照して下さい。
-
-  http://droonga.org/ja/tutorial/1.0.5/dump-restore/
-  http://droonga.org/ja/tutorial/1.0.5/add-replica/
+今回のリリースでは、安定性に関わるいくつかの問題が修正されました。
+そのため、より実運用に投入しやすくなってきています。
 
 Droongaは今後もさらに実装とドキュメントの整備を進め、完成度や実用性を
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
@@ -115,9 +106,8 @@ h2. Droonga 1.0.5 has been released
 Today we've released "Droonga 1.0.5":http://droonga.org/news/2014/07/29/release.html .
 
 Droonga is a distributed full text search engine, compatible to Groonga. The name is originated from "Distributed Groonga".
-
-The most important topic on this release is that new command line tools to modify cluster composition easily. You don't need to run　various commands again and again anymore.
-See tutorials: "how to dump and restore":http://droonga.org/tutorial/1.0.5/dump-restore/ and "how to modify replicas":http://droonga.org/tutorial/1.0.5/add-replica/ .
+On this release, some stability issues are fixed.
+Droonga becomes more safe, more usable.
 
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
@@ -139,7 +129,8 @@ h2. Droonga 1.0.5 をリリースしました
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
-今回のリリースでは、新しいコマンドラインツールによってクラスタのノード構成を簡単に変更できるようになりました。詳しくは、 "ダンプとリストアの手順":http://droonga.org/ja/tutorial/1.0.5/dump-restore/ と "replicaの構成の変更手順":http://droonga.org/ja/tutorial/1.0.5/add-replica/ の2つのチュートリアルを参照してください。
+今回のリリースでは、安定性に関わるいくつかの問題が修正されました。
+そのため、より実運用に投入しやすくなってきています。
 
 Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
@@ -156,10 +147,8 @@ Droonga 1.0.5 has been released! This is our first major release.
 
 Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga".
 
-The most important topic on this release is that new command line tools to modify cluster composition easily. See tutorials:
-
-http://droonga.org/tutorial/1.0.5/dump-restore/ 
-http://droonga.org/tutorial/1.0.5/add-replica/
+On this release, some stability issues are fixed.
+Droonga becomes more safe, more usable.
 ```
 
 ### [ ] Twitter
