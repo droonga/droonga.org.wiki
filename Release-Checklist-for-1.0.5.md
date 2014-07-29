@@ -20,12 +20,12 @@ Gem
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [ ] express-droonga https://npmjs.org/package/express-droonga (not needed)
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 Update list of releases for tutorials and reference also!
 
