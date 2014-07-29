@@ -10,8 +10,8 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
-* [ ] droonga-client http://rubygems.org/gems/droonga-client
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-client http://rubygems.org/gems/droonga-client
 * [ ] drntest http://rubygems.org/gems/drntest (not needed)
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer (not needed)
