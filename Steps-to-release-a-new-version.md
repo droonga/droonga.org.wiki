@@ -8,12 +8,13 @@ Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/
 Notes:
 
  * Install droonga-engine from the master/HEAD, not rubygems. Steps:
-   1. Install required packages. `sudo apt-get install git; sudo gem1.9.1 install bundler`
+   1. Install required packages. `sudo apt-get install git; sudo gem1.9.1 install bundler --no-ri --no-rdoc`
    2. Clone droonga-engine#master. `git clone https://github.com/droonga/droonga-engine.git`
    3. `cd` to the repository. `cd droonga-engine`
    4. Run `bundle install` or `bundle update`
-   5. Create gem package by `bundle exec rake build`
-   6. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
+   5. Install official "rroonga" `sudo gem1.9.1 install rroonga --no-ri --no-rdoc`
+   6. Create gem package by `bundle exec rake build`
+   7. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
  * Install droonga-http-server from the master/HEAD, not npmjsorg. Steps:
    1. Clone droonga-http-server#master. `git clone https://github.com/droonga/droonga-http-server.git`
    2. `cd` to the repository. `cd droonga-http-server`
