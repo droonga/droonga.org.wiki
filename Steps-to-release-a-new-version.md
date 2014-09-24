@@ -7,6 +7,11 @@ Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/
 
 Notes:
 
+ * Delete service users before installation.
+   1. `# userdel -r droonga-engine`
+   2. `# rm -rf /home/droonga-engine`
+   3. `# userdel -r droonga-http-server`
+   4. `# rm -rf /home/droonga-http-server`
  * Install droonga-engine from the master/HEAD, not rubygems. Steps:
    1. Install required packages. `sudo apt-get install git; sudo gem1.9.1 install bundler --no-ri --no-rdoc`
    2. Clone droonga-engine#master. `git clone https://github.com/droonga/droonga-engine.git`
