@@ -143,7 +143,7 @@ Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
@@ -172,7 +172,7 @@ Droongaは、Groongaと互換性がある分散型の全文検索システムで
 Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
 ```
 
-### [ ] Twitter
+### [x] Twitter
 
 https://twitter.com/groonga
 
