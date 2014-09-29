@@ -1,8 +1,8 @@
 ## Confirm Droonga works well
 
-* [ ] Run [initial tutorial](http://droonga.org/tutorial/1.0.6/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.6/dump-restore/).
-* [ ] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.6/add-replica/).
+* [x] Run [initial tutorial](http://droonga.org/tutorial/1.0.6/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.6/dump-restore/).
+* [x] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.6/add-replica/).
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/1.0.6/plugin-development/adapter/). (not needed)
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/1.0.6/plugin-development/handler/). (not needed)
 
@@ -10,27 +10,27 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
-* [ ] drntest http://rubygems.org/gems/drntest
+* [x] drntest http://rubygems.org/gems/drntest
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer (not needed)
-* [ ] grn2drn http://rubygems.org/gems/grn2drn
+* [x] grn2drn http://rubygems.org/gems/grn2drn
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
-* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 Update list of releases for tutorials and reference also!
 
-http://droonga.org/news/2014/09/29/release.ja.html
-http://droonga.org/news/2014/09/29/release.html
+ * http://droonga.org/news/2014/09/29/release.ja.html
+ * http://droonga.org/news/2014/09/29/release.html
 
 ### [ ] groonga-talk
 
