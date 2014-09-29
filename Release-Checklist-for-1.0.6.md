@@ -149,6 +149,8 @@ https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
 
+http://droonga.org/news/2014/09/29/release.html
+
 ```
 Droonga 1.0.6 has been released!
 
@@ -156,6 +158,18 @@ Droonga is a scalable data processing engine, based on a stream oriented process
 
 On this release, new installation scripts are available.
 You can install components and register them as system services easily.
+```
+
+http://droonga.org/news/2014/09/29/release.ja.html
+
+```
+Droonga 1.0.6 をリリースしました!
+
+Droongaは、Groongaと互換性がある分散型の全文検索システムです。
+「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
+
+今回のリリースでは、インストールスクリプトが用意されました。
+Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
 ```
 
 ### [ ] Twitter
