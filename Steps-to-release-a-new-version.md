@@ -102,6 +102,8 @@ Update them:
 
 Copy reference and tutorial for the next version.
 
+Note, *"current_version" means the version we are going to release, not the version for the next month*.
+
     $ current_version=1.0.3
     $ next_version=1.0.4
     $ targets="reference tutorial"
