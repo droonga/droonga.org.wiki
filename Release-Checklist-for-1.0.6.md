@@ -32,7 +32,7 @@ Update list of releases for tutorials and reference also!
  * http://droonga.org/news/2014/09/29/release.ja.html
  * http://droonga.org/news/2014/09/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -70,7 +70,7 @@ easily. For more details, see the release entry:
   http://droonga.org/news/2014/09/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -79,7 +79,7 @@ http://sourceforge.jp/projects/groonga/lists/archive/dev/
 ```text
 Subject: [ANN] Droonga 1.0.6
 
-結城です。
+Droonga開発チームの結城です。
 
 先月のリリースをスキップしたため2ヶ月ぶりとなりますが、
 本日、Droonga 1.0.6をリリースしました！
