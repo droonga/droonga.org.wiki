@@ -16,7 +16,7 @@ Gem
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer (not needed)
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
-* [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
+* [ ] drnbench http://rubygems.org/gems/drnbench
 
 Npm
 
