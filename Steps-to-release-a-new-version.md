@@ -10,12 +10,19 @@ Notes:
  * Delete service users before installation.
    
    ~~~
-   # userdel -r droonga-engine
-   # rm -rf /home/droonga-engine
-   # userdel -r droonga-http-server
-   # rm -rf /home/droonga-http-server
+   $ sudo userdel -r droonga-engine
+   $ sudo rm -rf /home/droonga-engine
+   $ sudo userdel -r droonga-http-server
+   $ sudo rm -rf /home/droonga-http-server
    ~~~
  * Install droonga-engine from the master/HEAD, not rubygems.
+   
+   ~~~
+   $ curl https://raw.githubusercontent.com/droonga/droonga-engine/master/install.sh | \
+       sudo VERSION=master bash
+   ~~~
+   
+   or
    
    ~~~
    # curl https://raw.githubusercontent.com/droonga/droonga-engine/master/install.sh | \
@@ -24,24 +31,37 @@ Notes:
  * Install droonga-http-server from the master/HEAD, not rubygems.
    
    ~~~
+   $ curl https://raw.githubusercontent.com/droonga/droonga-http-server/master/install.sh | \
+       sudo VERSION=master bash
+   ~~~
+   
+   or
+   
+   ~~~
    # curl https://raw.githubusercontent.com/droonga/droonga-http-server/master/install.sh | \
        VERSION=master bash
    ~~~
  * Install drndump from the master/HEAD, not rubygems.
    
    ~~~
+   $ sudo apt-get install git
+   $ sudo gem install bundler
    $ git clone https://github.com/droonga/drndump.git
    $ cd drndump
+   $ bundle install
    $ bundle exec rake build
-   # sudo gem install "pkg/*.gem" --no-ri --no-rdoc
+   $ sudo gem install "pkg/*.gem" --no-ri --no-rdoc
    ~~~
  * Install drnbench from the master/HEAD, not rubygems.
    
    ~~~
+   $ sudo apt-get install git
+   $ sudo gem install bundler
    $ git clone https://github.com/droonga/drnbench.git
    $ cd drnbench
+   $ bundle install
    $ bundle exec rake build
-   # sudo gem install "pkg/*.gem" --no-ri --no-rdoc
+   $ sudo gem install "pkg/*.gem" --no-ri --no-rdoc
    ~~~
 
 ## Write checklist
