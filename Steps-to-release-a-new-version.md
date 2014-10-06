@@ -44,7 +44,7 @@ Notes:
  * Install drndump from the master/HEAD, not rubygems.
    
    ~~~
-   $ sudo apt-get install git
+   $ sudo apt-get install git ruby-dev
    $ sudo gem install bundler
    $ git clone https://github.com/droonga/drndump.git
    $ cd drndump
@@ -55,7 +55,7 @@ Notes:
  * Install drnbench from the master/HEAD, not rubygems.
    
    ~~~
-   $ sudo apt-get install git
+   $ sudo apt-get install git ruby-dev
    $ sudo gem install bundler
    $ git clone https://github.com/droonga/drnbench.git
    $ cd drnbench
