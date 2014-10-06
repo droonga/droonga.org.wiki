@@ -35,6 +35,11 @@ Notes:
    2. `cd` to the repository. `cd drndump`
    3. Create gem package by `bundle exec rake build`
    4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
+ * Install drnbench from the master/HEAD, not rubygems. Steps:
+   1. Clone drnbench#master. `git clone https://github.com/droonga/drnbench.git`
+   2. `cd` to the repository. `cd drnbench`
+   3. Create gem package by `bundle exec rake build`
+   4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
 
 ## Write checklist
 
