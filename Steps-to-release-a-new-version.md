@@ -8,38 +8,41 @@ Try the [tutorial](http://droonga.org/tutorial/) ([Japanese](http://droonga.org/
 Notes:
 
  * Delete service users before installation.
-   1. `# userdel -r droonga-engine`
-   2. `# rm -rf /home/droonga-engine`
-   3. `# userdel -r droonga-http-server`
-   4. `# rm -rf /home/droonga-http-server`
- * Install droonga-engine from the master/HEAD, not rubygems. Steps:
-   1. Install required packages. `sudo apt-get install git; sudo gem1.9.1 install bundler --no-ri --no-rdoc`
-   2. Clone droonga-engine#master. `git clone https://github.com/droonga/droonga-engine.git`
-   3. `cd` to the repository. `cd droonga-engine`
-   4. Run `bundle install` or `bundle update`
-   5. Install official "rroonga" `sudo gem1.9.1 install rroonga --no-ri --no-rdoc`
-   6. Create gem package by `bundle exec rake build`
-   7. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
- * Install droonga-http-server from the master/HEAD, not npmjsorg. Steps:
-   1. Clone droonga-http-server#master. `git clone https://github.com/droonga/droonga-http-server.git`
-   2. `cd` to the repository. `cd droonga-http-server`
-   3. Modify the source of the express-droonga, like:
-      
-            "dependencies": {
-              "express": "*",
-              "express-droonga": "git://github.com/droonga/express-droonga.git#master"
-            }
-   4. Install dependencies by `sudo npm install -g`
- * Install drndump from the master/HEAD, not rubygems. Steps:
-   1. Clone drndump#master. `git clone https://github.com/droonga/drndump.git`
-   2. `cd` to the repository. `cd drndump`
-   3. Create gem package by `bundle exec rake build`
-   4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
- * Install drnbench from the master/HEAD, not rubygems. Steps:
-   1. Clone drnbench#master. `git clone https://github.com/droonga/drnbench.git`
-   2. `cd` to the repository. `cd drnbench`
-   3. Create gem package by `bundle exec rake build`
-   4. Install the built gem file by `sudo gem1.9.1 install "pkg/*.gem" --no-ri --no-rdoc`
+   
+   ~~~
+   # userdel -r droonga-engine
+   # rm -rf /home/droonga-engine
+   # userdel -r droonga-http-server
+   # rm -rf /home/droonga-http-server
+   ~~~
+ * Install droonga-engine from the master/HEAD, not rubygems.
+   
+   ~~~
+   # curl https://raw.githubusercontent.com/droonga/droonga-engine/master/install.sh | \
+       VERSION=master bash
+   ~~~
+ * Install droonga-http-server from the master/HEAD, not rubygems.
+   
+   ~~~
+   # curl https://raw.githubusercontent.com/droonga/droonga-http-server/master/install.sh | \
+       VERSION=master bash
+   ~~~
+ * Install drndump from the master/HEAD, not rubygems.
+   
+   ~~~
+   $ git clone https://github.com/droonga/drndump.git
+   $ cd drndump
+   $ bundle exec rake build
+   # sudo gem install "pkg/*.gem" --no-ri --no-rdoc
+   ~~~
+ * Install drnbench from the master/HEAD, not rubygems.
+   
+   ~~~
+   $ git clone https://github.com/droonga/drnbench.git
+   $ cd drnbench
+   $ bundle exec rake build
+   # sudo gem install "pkg/*.gem" --no-ri --no-rdoc
+   ~~~
 
 ## Write checklist
 
