@@ -57,7 +57,8 @@ About this release
 ------------------
 
 On this urgent release, a fatal issue in the service script is fixed.
-For more details, see the release entry:
+If you tried Droonga 1.0.6, always update them to 1.0.7 as described in the release entry.
+For more details, see:
   http://droonga.org/news/2014/10/07/release.html
 ```
 
@@ -78,6 +79,7 @@ Droonga開発チームの結城です。
   http://droonga.org/news/2014/10/07/release.ja.html
 
 今回のリリースでは、サービス起動スクリプトの致命的な欠陥が修正されました。
+Droonga 1.0.6を試された方は、リリースアナウンスに書かれている手順に従って、必ず1.0.7への更新をお願いします。
 詳細は上記のリリースアナウンスをご参照下さい。
 
 Droongaは今後もさらに実装とドキュメントの整備を進め、完成度や実用性を
@@ -100,7 +102,7 @@ Today we've released "Droonga 1.0.7":http://droonga.org/news/2014/10/07/release.
 
 Droonga is a distributed full text search engine, compatible to Groonga. The name is originated from "Distributed Groonga".
 On this urgent release, a fatal issue in the service script is fixed.
-If you tried Droonga 1.0.6, always update them to 1.0.7.
+If you tried Droonga 1.0.6, always update them to 1.0.7 as described in the release entry.
 
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
@@ -123,7 +125,7 @@ Droongaは、Groongaと互換性がある分散型の全文検索システムで
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
 今回のリリースでは、サービス起動スクリプトの致命的な欠陥が修正されました。
-Droonga 1.0.6を試された方は、必ず1.0.7への更新をお願いします。
+Droonga 1.0.6を試された方は、リリースアナウンスに書かれている手順に従って、必ず1.0.7への更新をお願いします。
 
 Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
@@ -141,7 +143,7 @@ Droonga 1.0.7 has been released!
 Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga".
 
 On this urgent release, a fatal issue in the service script is fixed.
-If you tried Droonga 1.0.6, always update them to 1.0.7.
+If you tried Droonga 1.0.6, always update them to 1.0.7 as described in the release entry.
 
 http://droonga.org/news/2014/10/07/release.html
 ```
@@ -153,7 +155,7 @@ Droongaは、Groongaと互換性がある分散型の全文検索システムで
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
 今回のリリースでは、サービス起動スクリプトの致命的な欠陥が修正されました。
-Droonga 1.0.6を試された方は、必ず1.0.7への更新をお願いします。
+Droonga 1.0.6を試された方は、リリースアナウンスに書かれている手順に従って、必ず1.0.7への更新をお願いします。
 http://droonga.org/news/2014/10/07/release.ja.html
 ```
 
