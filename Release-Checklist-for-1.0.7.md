@@ -10,18 +10,18 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
 * [ ] drntest http://rubygems.org/gems/drntest (not needed)
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer (not needed)
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
-* [ ] drnbench http://rubygems.org/gems/drnbench
+* [x] drnbench http://rubygems.org/gems/drnbench
 
 Npm
 
 * [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
-* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
