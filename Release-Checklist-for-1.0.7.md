@@ -20,19 +20,19 @@ Gem
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
 * [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 Update list of releases for tutorials and reference also!
 
  * http://droonga.org/news/2014/10/07/release.ja.html
  * http://droonga.org/news/2014/10/07/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -62,7 +62,7 @@ For more details, see:
   http://droonga.org/news/2014/10/07/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
