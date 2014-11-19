@@ -10,7 +10,7 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine (not needed)
+* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
 * [ ] drntest http://rubygems.org/gems/drntest (not needed)
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
@@ -20,8 +20,8 @@ Gem
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server (not needed)
-* [ ] express-droonga https://npmjs.org/package/express-droonga (not needed)
+* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [ ] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
@@ -29,8 +29,8 @@ Npm
 
 Update list of releases for tutorials and reference also!
 
- * http://droonga.org/news/2014/10/29/release.ja.html
- * http://droonga.org/news/2014/10/29/release.html
+ * http://droonga.org/news/2014/11/29/release.ja.html
+ * http://droonga.org/news/2014/11/29/release.html
 
 ### [ ] groonga-talk
 
@@ -45,7 +45,7 @@ Subject: [ANN] Droonga 1.0.8
 Hi,
 
 Droonga project has been released Droonga 1.0.8:
-  http://droonga.org/news/2014/10/29/release.html
+  http://droonga.org/news/2014/11/29/release.html
 
 What's Droonga?
 -------------
@@ -56,10 +56,11 @@ A Droonga cluster works like an HTTP server compatible to Groonga with the repli
 About this release
 ------------------
 
-On this release, new installation scripts are available.
-You can install components and register them as system services
-easily. For more details, see the release entry:
-  http://droonga.org/news/2014/10/29/release.html
+On this release, a front-end HTTP server works with multiple
+back-end Droonga Engine nodes. Even if some Engine nodes die,
+HTTP servers can work with remaining Engine nodes. For more
+details, see the release entry:
+  http://droonga.org/news/2014/11/29/release.html
 ```
 
 ### [ ] groonga-dev
@@ -76,12 +77,12 @@ Droonga開発チームの結城です。
 本日、Droonga 1.0.8をリリースしました！
 
 リリースアナウンスのエントリー:
-  http://droonga.org/news/2014/10/29/release.ja.html
+  http://droonga.org/news/2014/11/29/release.ja.html
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービス
-としての登録を簡単に行えるようになりましたので、より気軽にDroongaを
-お試しいただけます。
+今回のリリースでは、フロントエンドのHTTPサーバがバックエンドとして
+複数のDroonga Engineノードに接続できるようになりました。
+クラスタ内のEngineノードが停止した場合でも、残ったEngineノードに
+接続する形で動作し続けます。
 詳細は上記のリリースアナウンスをご参照下さい。
 
 Droongaは今後もさらに実装とドキュメントの整備を進め、完成度や実用性を
@@ -100,11 +101,12 @@ title: Droonga 1.0.8 has been released
 
 h2. Droonga 1.0.8 has been released
 
-Today we've released "Droonga 1.0.8":http://droonga.org/news/2014/10/29/release.html .
+Today we've released "Droonga 1.0.8":http://droonga.org/news/2014/11/29/release.html .
 
 Droonga is a distributed full text search engine, compatible to Groonga. The name is originated from "Distributed Groonga".
-On this release, new installation scripts are available.
-You can install components and register them as system services easily.
+On this release, a front-end HTTP server works with multiple
+back-end Droonga Engine nodes. Even if some Engine nodes die,
+HTTP servers can work with remaining Engine nodes.
 
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
@@ -121,13 +123,15 @@ title: Droonga 1.0.8 をリリースしました
 
 h2. Droonga 1.0.8 をリリースしました
 
-"Droonga 1.0.8":http://droonga.org/news/2014/10/29/release.ja.html をリリースしました！
+"Droonga 1.0.8":http://droonga.org/news/2014/11/29/release.ja.html をリリースしました！
 
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
+今回のリリースでは、フロントエンドのHTTPサーバがバックエンドとして
+複数のDroonga Engineノードに接続できるようになりました。
+クラスタ内のEngineノードが停止した場合でも、残ったEngineノードに
+接続する形で動作し続けます。
 
 Droonga は現在活発に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
@@ -139,18 +143,19 @@ https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
 
-http://droonga.org/news/2014/10/29/release.html
+http://droonga.org/news/2014/11/29/release.html
 
 ```
 Droonga 1.0.8 has been released!
 
 Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga".
 
-On this release, new installation scripts are available.
-You can install components and register them as system services easily.
+On this release, a front-end HTTP server works with multiple
+back-end Droonga Engine nodes. Even if some Engine nodes die,
+HTTP servers can work with remaining Engine nodes.
 ```
 
-http://droonga.org/news/2014/10/29/release.ja.html
+http://droonga.org/news/2014/11/29/release.ja.html
 
 ```
 Droonga 1.0.8 をリリースしました!
@@ -158,8 +163,11 @@ Droonga 1.0.8 をリリースしました!
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
+今回のリリースでは、フロントエンドのHTTPサーバがバックエンドとして
+複数のDroonga Engineノードに接続できるようになりました。
+クラスタ内のEngineノードが停止した場合でも、残ったEngineノードに
+接続する形で動作し続けます。
+
 ```
 
 ### [ ] Twitter
@@ -167,9 +175,9 @@ Droongaの構成コンポーネントのインストールと、システムの�
 https://twitter.com/groonga
 
 ```text
-Droonga 1.0.8 is out! Droonga is a distributed, scalable data processing engine. http://droonga.org/news/2014/10/29/release.html
+Droonga 1.0.8 is out! Droonga is a distributed, scalable data processing engine. http://droonga.org/news/2014/11/29/release.html
 ```
 
 ```text
-Droonga 1.0.8をリリースしました！ 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい： http://droonga.org/news/2014/10/29/release.ja.html
+Droonga 1.0.8をリリースしました！ 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい： http://droonga.org/news/2014/11/29/release.ja.html
 ```
