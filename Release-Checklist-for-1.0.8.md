@@ -32,7 +32,7 @@ Update list of releases for tutorials and reference also!
  * http://droonga.org/news/2014/11/29/release.ja.html
  * http://droonga.org/news/2014/11/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -63,7 +63,7 @@ details, see the release entry:
   http://droonga.org/news/2014/11/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -89,7 +89,7 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -110,7 +110,7 @@ On this release, a front-end HTTP server works with multiple back-end Droonga En
 Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
