@@ -1,8 +1,8 @@
 ## Confirm Droonga works well
 
-* [ ] Run [initial tutorial](http://droonga.org/tutorial/1.0.9/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.9/dump-restore/).
-* [ ] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.9/add-replica/).
+* [x] Run [initial tutorial](http://droonga.org/tutorial/1.0.9/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [dump-restore tutorial](http://droonga.org/tutorial/1.0.9/dump-restore/).
+* [x] Run [add-replica tutorial](http://droonga.org/tutorial/1.0.9/add-replica/).
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/1.0.9/plugin-development/adapter/). (not needed)
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/1.0.9/plugin-development/handler/). (not needed)
 
@@ -10,7 +10,7 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine (not needed)
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
 * [ ] drntest http://rubygems.org/gems/drntest (not needed)
 * [ ] drndump http://rubygems.org/gems/drndump (not needed)
@@ -20,8 +20,8 @@ Gem
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server (not needed)
-* [ ] express-droonga https://npmjs.org/package/express-droonga (not needed)
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
