@@ -29,8 +29,8 @@ Npm
 
 Update list of releases for tutorials and reference also!
 
- * http://droonga.org/news/2015/01/29/release.ja.html
- * http://droonga.org/news/2015/01/29/release.html
+ * http://droonga.org/news/2015/02/09/release.ja.html
+ * http://droonga.org/news/2015/02/09/release.html
 
 ### [ ] groonga-talk
 
@@ -45,7 +45,7 @@ Subject: [ANN] Droonga 1.1.2
 Hi,
 
 Droonga project has been released Droonga 1.1.2:
-  http://droonga.org/news/2015/01/29/release.html
+  http://droonga.org/news/2015/02/09/release.html
 
 What's Droonga?
 -------------
@@ -59,7 +59,7 @@ About this release
 On this release, new installation scripts are available.
 You can install components and register them as system services
 easily. For more details, see the release entry:
-  http://droonga.org/news/2015/01/29/release.html
+  http://droonga.org/news/2015/02/09/release.html
 ```
 
 ### [ ] groonga-dev
@@ -76,7 +76,7 @@ Droonga開発チームの結城です。
 本日、Droonga 1.1.2をリリースしました！
 
 リリースアナウンスのエントリー:
-  http://droonga.org/news/2015/01/29/release.ja.html
+  http://droonga.org/news/2015/02/09/release.ja.html
 
 今回のリリースでは、インストールスクリプトが用意されました。
 Droongaの構成コンポーネントのインストールと、システムのサービス
@@ -100,7 +100,7 @@ title: Droonga 1.1.2 has been released
 
 h2. Droonga 1.1.2 has been released
 
-Today we've released "Droonga 1.1.2":http://droonga.org/news/2015/01/29/release.html .
+Today we've released "Droonga 1.1.2":http://droonga.org/news/2015/02/09/release.html .
 
 Droonga is a distributed full text search engine, compatible to Groonga. The name is originated from "Distributed Groonga".
 On this release, new installation scripts are available.
@@ -121,7 +121,7 @@ title: Droonga 1.1.2 をリリースしました
 
 h2. Droonga 1.1.2 をリリースしました
 
-"Droonga 1.1.2":http://droonga.org/news/2015/01/29/release.ja.html をリリースしました！
+"Droonga 1.1.2":http://droonga.org/news/2015/02/09/release.ja.html をリリースしました！
 
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
@@ -139,7 +139,7 @@ https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
 
-http://droonga.org/news/2015/01/29/release.html
+http://droonga.org/news/2015/02/09/release.html
 
 ```
 Droonga 1.1.2 has been released!
@@ -150,7 +150,7 @@ On this release, new installation scripts are available.
 You can install components and register them as system services easily.
 ```
 
-http://droonga.org/news/2015/01/29/release.ja.html
+http://droonga.org/news/2015/02/09/release.ja.html
 
 ```
 Droonga 1.1.2 をリリースしました!
@@ -167,9 +167,9 @@ Droongaの構成コンポーネントのインストールと、システムの�
 https://twitter.com/groonga
 
 ```text
-Droonga 1.1.2 is out! Droonga is a distributed, scalable data processing engine. http://droonga.org/news/2015/01/29/release.html
+Droonga 1.1.2 is out! Droonga is a distributed, scalable data processing engine. http://droonga.org/news/2015/02/09/release.html
 ```
 
 ```text
-Droonga 1.1.2をリリースしました！ 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい： http://droonga.org/news/2015/01/29/release.ja.html
+Droonga 1.1.2をリリースしました！ 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい： http://droonga.org/news/2015/02/09/release.ja.html
 ```
