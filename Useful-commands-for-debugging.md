@@ -1,4 +1,4 @@
-# Serfクラスタの様子を見る
+## Serfクラスタの様子を見る
 
 ~~~
 $ sudo -u droonga-engine -H /home/droonga-engine/droonga/serf members -rpc-addr node0:7373
@@ -10,3 +10,41 @@ node1:10031/droonga     192.168.100.51:7946  alive  role=engine,cluster_id=29a2f
 
  * `-rpc-addr`を`(hostname):7373`にすると、Engineから見た時のクラスタの様子が見える。
  * `-rpc-addr`を`(hostname):8373`にすると、Protocol Adapterから見た時のクラスタの様子が見える。
+ * `-format json`を加えると、結果をJSON形式で見ることができる。
+
+## Protocol Adapterを通して、クラスタの構成を見る
+
+~~~
+$ curl "http://node0:10041/droonga/system/status?" | jq "."
+{
+  "nodes": {
+    "node0:10031/droonga": {
+      "live": true
+    }
+  }
+}
+~~~
+
+## Protocol Adapterを通さずに、Engineが認識しているクラスタの構成を見る
+
+~~~
+$ echo '{"dataset":"Default","type":"system.status"}' | \
+    droonga-request --host node0 --receiver-host node1
+Elapsed time: 0.003526426
+{
+  "inReplyTo": "1417338968.0856526",
+  "statusCode": 200,
+  "type": "system.status.result",
+  "body": {
+    "nodes": {
+      "node0:10031/droonga": {
+        "live": false
+      },
+      "node1:10031/droonga": {
+        "live": true
+      }
+    }
+  }
+}
+~~~
+
