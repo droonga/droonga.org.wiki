@@ -48,3 +48,15 @@ Elapsed time: 0.003526426
 }
 ~~~
 
+## Protocol Adapterが接続しているEngineの一覧を見る
+
+~~~
+$ curl "http://node0:10041/engines" | jq "."                                                      
+{
+  "hostNames": [
+    "node1",
+    "node0"
+  ],
+  "clusterId": "29a2f18f5a7f6c2f0d471ef618ed9d4369f56750"
+}
+~~~
