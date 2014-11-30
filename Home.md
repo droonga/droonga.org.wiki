@@ -8,6 +8,11 @@
 
 Future releases
 
+ * [[Release Checklist for 1.1.5]]
+ * [[Release Checklist for 1.1.4]]
+ * [[Release Checklist for 1.1.3]]
+ * [[Release Checklist for 1.1.2]]
+ * [[Release Checklist for 1.1.1]]
  * [[Release Checklist for 1.1.0]]
 
 Next release
