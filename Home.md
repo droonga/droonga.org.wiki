@@ -1,3 +1,7 @@
+## Development
+
+ * [[Useful commands for debugging]]
+
 ## Releases
 
 [[Steps to release a new version]]
