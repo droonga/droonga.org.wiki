@@ -92,36 +92,41 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 
 http://groonga.org/blog/
 
-```textile
+```text
 ---
 layout: post.en
 title: Droonga 1.1.1 has been released
+description: Droonga 1.1.1 has been released
 ---
 
-h2. Droonga 1.1.1 has been released
+## Droonga 1.1.1 has been released
 
-Today we've released "Droonga 1.1.1":http://droonga.org/news/2015/01/29/release.html .
+Today we've released [Droonga 1.1.1](http://droonga.org/news/2015/01/29/release.html).
 
-Droonga is a distributed full text search engine, compatible to Groonga. The name is originated from "Distributed Groonga".
+Droonga is a distributed full text search engine, compatible to Groonga.
+The name is originated from "Distributed Groonga".
+
 On this release, new installation scripts are available.
 You can install components and register them as system services easily.
 
-Now Droonga is under active development. Please try Droonga and join us to accelerate the development!
+Now Droonga is under active development.
+Please try Droonga and join us to accelerate the development!
 ```
 
 ### [ ] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
-```textile
+```text
 ---
 layout: post.ja
 title: Droonga 1.1.1 をリリースしました
+description: Droonga 1.1.1 をリリースしました
 ---
 
-h2. Droonga 1.1.1 をリリースしました
+## Droonga 1.1.1 をリリースしました
 
-"Droonga 1.1.1":http://droonga.org/news/2015/01/29/release.ja.html をリリースしました！
+[Droonga 1.1.1](http://droonga.org/news/2015/01/29/release.ja.html)をリリースしました！
 
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
@@ -167,9 +172,13 @@ Droongaの構成コンポーネントのインストールと、システムの�
 https://twitter.com/groonga
 
 ```text
-Droonga 1.1.1 is out! Droonga is a distributed, scalable data processing engine. http://droonga.org/news/2015/01/29/release.html
+Droonga 1.1.1 is out!
+Droonga is a distributed, scalable data processing engine.
+http://droonga.org/news/2015/01/29/release.html
 ```
 
 ```text
-Droonga 1.1.1をリリースしました！ 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい： http://droonga.org/news/2015/01/29/release.ja.html
+Droonga 1.1.1をリリースしました！
+分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい：
+http://droonga.org/news/2015/01/29/release.ja.html
 ```
