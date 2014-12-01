@@ -13,14 +13,14 @@ Future releases
  * [[Release Checklist for 1.1.3]]
  * [[Release Checklist for 1.1.2]]
  * [[Release Checklist for 1.1.1]]
- * [[Release Checklist for 1.1.0]]
 
 Next release
 
- * [[Release Checklist for 1.0.9]]
+ * [[Release Checklist for 1.1.0]]
 
 Past releases
 
+ * [[Release Checklist for 1.0.9]]
  * [[Release Checklist for 1.0.8]]
  * [[Release Checklist for 1.0.7]]
  * [[Release Checklist for 1.0.6]]
