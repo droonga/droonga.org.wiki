@@ -41,21 +41,14 @@ $ curl "http://node0:10041/droonga/system/status?" | jq "."
 ## Protocol Adapterを通さずに、Engineが認識しているクラスタの構成を見る
 
 ~~~
-$ echo '{"dataset":"Default","type":"system.status"}' | \
-    droonga-request --host node0 --receiver-host node1
-Elapsed time: 0.003526426
+$ droonga-system-status --host node0 --receiver-host node1 --pretty
 {
-  "inReplyTo": "1417338968.0856526",
-  "statusCode": 200,
-  "type": "system.status.result",
-  "body": {
-    "nodes": {
-      "node0:10031/droonga": {
-        "live": false
-      },
-      "node1:10031/droonga": {
-        "live": true
-      }
+  "nodes": {
+    "node0:10031/droonga": {
+      "live": false
+    },
+    "node1:10031/droonga": {
+      "live": true
     }
   }
 }
