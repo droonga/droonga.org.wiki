@@ -20,8 +20,8 @@ Gem
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
-* [ ] express-droonga https://npmjs.org/package/express-droonga
+* [x] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [x] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
