@@ -94,7 +94,7 @@ Droongaは今後もさらに実装とドキュメントの整備を進め、完�
 高めていく予定です。これからのDroongaにも、どうぞご期待下さい！
 ```
 
-### [ ] blogroonga (en)
+### [x] blogroonga (en)
 
 http://groonga.org/blog/
 
@@ -112,14 +112,15 @@ Today we've released [Droonga 1.1.0](http://droonga.org/news/2015/04/29/release.
 Droonga is a distributed full text search engine, compatible to Groonga.
 The name is originated from "Distributed Groonga".
 
-On this release, new installation scripts are available.
-You can install components and register them as system services easily.
+The most important topic on this release is *true hot-add of replica nodes*.
+It was one of long-planned features of Droonga, but we've got it.
+Now you can add new replica nodes to your Droonga cluster without any downtime, even if you don't stop crawling/adding new data!
 
-Now Droonga is under active development.
+Now Droonga is under development continuously.
 Please try Droonga and join us to accelerate the development!
 ```
 
-### [ ] blogroonga (ja)
+### [x] blogroonga (ja)
 
 http://groonga.org/ja/blog/
 
@@ -137,31 +138,32 @@ description: Droonga 1.1.0 をリリースしました
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
+今回のリリースにおける最大の改善点は、*replicaノードの完全なHot-Addへの対応*です。
+この機能はDroongaに必要な基本機能の1つとして長らく認識されていましたが、ようやく実現の運びとなりました。
+Droongaクラスタは、ダウンタイム無しでreplicaノードを追加できるようになりました。
+クローリングや新規データの追加を停止する必要はもうありません！
 
-Droonga は現在活発に開発が行われております。
+Droonga は現在も継続的に開発が行われております。
 興味を持たれた方は、試しに使ってみたり、ぜひ開発に参加してください！
 ```
 
-### [ ] facebook
+### [x] facebook
 
 https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
-
-http://droonga.org/news/2015/04/29/release.html
 
 ```
 Droonga 1.1.0 has been released!
 
 Droonga is a scalable data processing engine, based on a stream oriented processing model. The name is originated from "Distributed Groonga".
 
-On this release, new installation scripts are available.
-You can install components and register them as system services easily.
+On this release, true hot-add of replica nodes is available.
+Now you can add new replica nodes to your Droonga cluster without any downtime.
+
+http://droonga.org/news/2015/04/29/release.html
 ```
 
-http://droonga.org/news/2015/04/29/release.ja.html
 
 ```
 Droonga 1.1.0 をリリースしました!
@@ -169,11 +171,14 @@ Droonga 1.1.0 をリリースしました!
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービスとしての登録を簡単に行えるようになりましたので、より気軽にDroongaをお試しいただけます。
+今回のリリースでは、replicaノードの完全なHot-Addに対応しました。
+ダウンタイム無しでreplicaノードを追加できます。
+クローリングや新規データの追加を停止する必要はもうありません！
+
+http://droonga.org/news/2015/04/29/release.ja.html
 ```
 
-### [ ] Twitter
+### [x] Twitter
 
 https://twitter.com/groonga
 
