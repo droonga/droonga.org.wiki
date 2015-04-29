@@ -1,8 +1,8 @@
 ## Confirm Droonga works well
 
-* [ ] Run [initial tutorial](http://droonga.org/tutorial/1.1.0/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
-* [ ] Run [dump-restore tutorial](http://droonga.org/tutorial/1.1.0/dump-restore/).
-* [ ] Run [add-replica tutorial](http://droonga.org/tutorial/1.1.0/add-replica/).
+* [x] Run [initial tutorial](http://droonga.org/tutorial/1.1.0/groonga/) with droonga-engine and express-droonga on master and confirm they return the expected result.
+* [x] Run [dump-restore tutorial](http://droonga.org/tutorial/1.1.0/dump-restore/).
+* [x] Run [add-replica tutorial](http://droonga.org/tutorial/1.1.0/add-replica/).
 * [ ] Run [plugin development tutorial of adapter](http://droonga.org/tutorial/1.1.0/plugin-development/adapter/). (not needed)
 * [ ] Run [plugin development tutorial of handler](http://droonga.org/tutorial/1.1.0/plugin-development/handler/). (not needed)
 
@@ -10,18 +10,18 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine (not needed)
-* [ ] droonga-client http://rubygems.org/gems/droonga-client (not needed)
-* [ ] drntest http://rubygems.org/gems/drntest (not needed)
-* [ ] drndump http://rubygems.org/gems/drndump (not needed)
+* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-client http://rubygems.org/gems/droonga-client
+* [x] drntest http://rubygems.org/gems/drntest
+* [x] drndump http://rubygems.org/gems/drndump
 * [ ] droonga-message-pack-packer-ruby http://rubygems.org/gems/droonga-message-pack-packer (not needed)
 * [ ] grn2drn http://rubygems.org/gems/grn2drn (not needed)
 * [ ] drnbench http://rubygems.org/gems/drnbench (not needed)
 
 Npm
 
-* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server (not needed)
-* [ ] express-droonga https://npmjs.org/package/express-droonga (not needed)
+* [ ] droonga-http-server https://npmjs.org/package/droonga-http-server
+* [ ] express-droonga https://npmjs.org/package/express-droonga
 
 ## Announce
 
@@ -29,8 +29,8 @@ Npm
 
 Update list of releases for tutorials and reference also!
 
- * http://droonga.org/news/2014/12/29/release.ja.html
- * http://droonga.org/news/2014/12/29/release.html
+ * http://droonga.org/news/2015/04/29/release.ja.html
+ * http://droonga.org/news/2015/04/29/release.html
 
 ### [ ] groonga-talk
 
@@ -45,7 +45,7 @@ Subject: [ANN] Droonga 1.1.0
 Hi,
 
 Droonga project has been released Droonga 1.1.0:
-  http://droonga.org/news/2014/12/29/release.html
+  http://droonga.org/news/2015/04/29/release.html
 
 What's Droonga?
 -------------
@@ -59,7 +59,7 @@ About this release
 On this release, new installation scripts are available.
 You can install components and register them as system services
 easily. For more details, see the release entry:
-  http://droonga.org/news/2014/12/29/release.html
+  http://droonga.org/news/2015/04/29/release.html
 ```
 
 ### [ ] groonga-dev
@@ -76,7 +76,7 @@ Droonga開発チームの結城です。
 本日、Droonga 1.1.0をリリースしました！
 
 リリースアナウンスのエントリー:
-  http://droonga.org/news/2014/12/29/release.ja.html
+  http://droonga.org/news/2015/04/29/release.ja.html
 
 今回のリリースでは、インストールスクリプトが用意されました。
 Droongaの構成コンポーネントのインストールと、システムのサービス
@@ -101,7 +101,7 @@ description: Droonga 1.1.0 has been released
 
 ## Droonga 1.1.0 has been released
 
-Today we've released [Droonga 1.1.0](http://droonga.org/news/2014/12/29/release.html).
+Today we've released [Droonga 1.1.0](http://droonga.org/news/2015/04/29/release.html).
 
 Droonga is a distributed full text search engine, compatible to Groonga.
 The name is originated from "Distributed Groonga".
@@ -126,7 +126,7 @@ description: Droonga 1.1.0 をリリースしました
 
 ## Droonga 1.1.0 をリリースしました
 
-[Droonga 1.1.0](http://droonga.org/news/2014/12/29/release.ja.html)をリリースしました！
+[Droonga 1.1.0](http://droonga.org/news/2015/04/29/release.ja.html)をリリースしました！
 
 Droongaは、Groongaと互換性がある分散型の全文検索システムです。
 「Distributed Groonga」に由来するその名が示す通り、DroongaはGroongaをベースに構築されています。
@@ -144,7 +144,7 @@ https://www.facebook.com/groonga
 
 Share droonga.org entry with attractive message:
 
-http://droonga.org/news/2014/12/29/release.html
+http://droonga.org/news/2015/04/29/release.html
 
 ```
 Droonga 1.1.0 has been released!
@@ -155,7 +155,7 @@ On this release, new installation scripts are available.
 You can install components and register them as system services easily.
 ```
 
-http://droonga.org/news/2014/12/29/release.ja.html
+http://droonga.org/news/2015/04/29/release.ja.html
 
 ```
 Droonga 1.1.0 をリリースしました!
@@ -174,11 +174,11 @@ https://twitter.com/groonga
 ```text
 Droonga 1.1.0 is out!
 Droonga is a distributed, scalable data processing engine.
-http://droonga.org/news/2014/12/29/release.html
+http://droonga.org/news/2015/04/29/release.html
 ```
 
 ```text
 Droonga 1.1.0をリリースしました！
 分散型のスケーラブルなデータ処理エンジンであるDroongaの最新情報は、こちらをご覧下さい：
-http://droonga.org/news/2014/12/29/release.ja.html
+http://droonga.org/news/2015/04/29/release.ja.html
 ```
