@@ -10,7 +10,7 @@
 
 Gem
 
-* [ ] droonga-engine http://rubygems.org/gems/droonga-engine
+* [x] droonga-engine http://rubygems.org/gems/droonga-engine
 * [x] droonga-client http://rubygems.org/gems/droonga-client
 * [x] drntest http://rubygems.org/gems/drntest
 * [x] drndump http://rubygems.org/gems/drndump
