@@ -32,7 +32,7 @@ Update list of releases for tutorials and reference also!
  * http://droonga.org/news/2015/04/29/release.ja.html
  * http://droonga.org/news/2015/04/29/release.html
 
-### [ ] groonga-talk
+### [x] groonga-talk
 
 groonga-talk@lists.sourceforge.net
 
@@ -50,19 +50,23 @@ Droonga project has been released Droonga 1.1.0:
 What's Droonga?
 -------------
 
-Droonga is a distributed full text search engine, compatible to Groonga.
-A Droonga cluster works like an HTTP server compatible to Groonga with the replication feature.
+Droonga is a distributed full text search engine, compatible
+to Groonga. A Droonga cluster works like an HTTP server
+compatible to Groonga with the replication feature.
 
 About this release
 ------------------
 
-On this release, new installation scripts are available.
-You can install components and register them as system services
-easily. For more details, see the release entry:
+The most important topic on this release is
+*true hot-add of replica nodes*. It was one of long-planned
+features of Droonga, but we've got it. Now you can add new
+replica nodes to your Droonga cluster without any downtime,
+even if you don't stop crawling/adding new data!
+For more details, see the release entry:
   http://droonga.org/news/2015/04/29/release.html
 ```
 
-### [ ] groonga-dev
+### [x] groonga-dev
 
 groonga-dev@lists.sourceforge.jp
 
@@ -78,10 +82,12 @@ Droonga開発チームの結城です。
 リリースアナウンスのエントリー:
   http://droonga.org/news/2015/04/29/release.ja.html
 
-今回のリリースでは、インストールスクリプトが用意されました。
-Droongaの構成コンポーネントのインストールと、システムのサービス
-としての登録を簡単に行えるようになりましたので、より気軽にDroongaを
-お試しいただけます。
+今回のリリースにおける最大の改善点は、*replicaノードの完全な
+Hot-Addへの対応*です。
+この機能はDroongaに必要な基本機能の1つとして長らく認識されて
+いましたが、ようやく実現の運びとなりました。Droongaクラスタは、
+ダウンタイム無しでreplicaノードを追加できるようになりました。
+クローリングや新規データの追加を停止する必要はもうありません！
 詳細は上記のリリースアナウンスをご参照下さい。
 
 Droongaは今後もさらに実装とドキュメントの整備を進め、完成度や実用性を
