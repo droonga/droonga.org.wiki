@@ -25,7 +25,7 @@ Npm
 
 ## Announce
 
-### [ ] droonga.org
+### [x] droonga.org
 
 Update list of releases for tutorials and reference also!
 
